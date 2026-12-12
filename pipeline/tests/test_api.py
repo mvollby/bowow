@@ -205,3 +205,42 @@ def test_existing_profile_keeps_fields_the_post_omits():
     assert org.revenue == 400_000
     assert org.mission == "original mission text that is long enough"
     assert org.website == "https://example.org"
+
+
+def test_project_context_survives_http_save_read_and_partial_update(server):
+    status, body = post(server, {
+        'name':'Fictional Project API Test',
+        'country':'CO',
+        'applicant_type':'Nonprofit',
+        'project':{'country':'CO','locality':'Cauca','region':'Cauca','county':'Test county','municipality':'Popayán','requested_amount':1000,
+                   'total_budget':1500,'currency':'USD','activities':['language education'],
+                   'costs':[{'category':'training','amount':1500}]},
+        'applicant_details':{'legal_status':'registered_nonprofit','public_charity_status':'test_status','legal_years':3,'paid_staff':0},
+    })
+    assert status == 200
+    org_id=body['org_id']
+    status, profile=get(server, f'/api/profile?org_id={org_id}')
+    assert status == 200
+    assert profile['country']=='CO' and profile['project']['country']=='CO'
+    assert profile['project']['costs'][0]['category']=='training'
+    assert profile['project']['region']=='Cauca' and profile['project']['county']=='Test county'
+    assert profile['project']['municipality']=='Popayán'
+    assert profile['applicant_details']['public_charity_status']=='test_status'
+    assert profile['applicant_details']['legal_status']=='registered_nonprofit'
+    status,_=post(server,{'org_id':org_id,'project':{'requested_amount':1200}})
+    assert status == 200
+    _,profile=get(server,f'/api/profile?org_id={org_id}')
+    assert profile['project']['currency']=='USD' and profile['project']['requested_amount']==1200
+    status,_=post(server,{'org_id':org_id,'project':{'requested_amount':2000}})
+    assert status == 422
+    _,profile=get(server,f'/api/profile?org_id={org_id}')
+    assert profile['project']['requested_amount']==1200
+
+
+def test_match_counts_distinguish_unknown_from_verified(server):
+    _,body=post(server,{'name':'Unknowns','country':'CA','applicant_type':'Nonprofit'})
+    status,result=get(server,f"/api/match?org_id={body['org_id']}")
+    assert status == 200
+    assert result['eligible']==1
+    assert result['verified_count']==0
+    assert result['unknown_count']==1

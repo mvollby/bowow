@@ -1,0 +1,234 @@
+{
+  "as_of": "2026-12-12",
+  "profile_count": 6,
+  "label_count": 41,
+  "arms": {
+    "baseline": {
+      "all": {
+        "case_count": 6,
+        "fixed_slots": 30,
+        "counts": {
+          "poor": 13,
+          "blocked": 12,
+          "conditional": 4,
+          "good": 1
+        },
+        "good_at_5": 0.03333333333333333,
+        "cases_with_good": [
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [],
+        "good_ranks": {
+          "ca-hamilton-food": [
+            4
+          ]
+        }
+      },
+      "development": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "poor": 5,
+          "blocked": 7,
+          "conditional": 2,
+          "good": 1
+        },
+        "good_at_5": 0.06666666666666667,
+        "cases_with_good": [
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [],
+        "good_ranks": {
+          "ca-hamilton-food": [
+            4
+          ]
+        }
+      },
+      "reserved": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "blocked": 5,
+          "poor": 8,
+          "conditional": 2
+        },
+        "good_at_5": 0.0,
+        "cases_with_good": [],
+        "cases_with_good_first": [],
+        "good_ranks": {}
+      }
+    },
+    "code_only": {
+      "all": {
+        "case_count": 6,
+        "fixed_slots": 30,
+        "counts": {
+          "blocked": 12,
+          "conditional": 5,
+          "poor": 12,
+          "good": 1
+        },
+        "good_at_5": 0.03333333333333333,
+        "cases_with_good": [
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [
+          "ca-hamilton-food"
+        ],
+        "good_ranks": {
+          "ca-hamilton-food": [
+            1
+          ]
+        }
+      },
+      "development": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "blocked": 7,
+          "conditional": 3,
+          "poor": 4,
+          "good": 1
+        },
+        "good_at_5": 0.06666666666666667,
+        "cases_with_good": [
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [
+          "ca-hamilton-food"
+        ],
+        "good_ranks": {
+          "ca-hamilton-food": [
+            1
+          ]
+        }
+      },
+      "reserved": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "blocked": 5,
+          "poor": 8,
+          "conditional": 2
+        },
+        "good_at_5": 0.0,
+        "cases_with_good": [],
+        "cases_with_good_first": [],
+        "good_ranks": {}
+      }
+    },
+    "source_enriched": {
+      "all": {
+        "case_count": 6,
+        "fixed_slots": 30,
+        "counts": {
+          "blocked": 11,
+          "conditional": 5,
+          "good": 2,
+          "poor": 12
+        },
+        "good_at_5": 0.06666666666666667,
+        "cases_with_good": [
+          "us-buffalo-literacy",
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [
+          "ca-hamilton-food"
+        ],
+        "good_ranks": {
+          "us-buffalo-literacy": [
+            3
+          ],
+          "ca-hamilton-food": [
+            1
+          ]
+        }
+      },
+      "development": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "blocked": 6,
+          "conditional": 3,
+          "good": 2,
+          "poor": 4
+        },
+        "good_at_5": 0.13333333333333333,
+        "cases_with_good": [
+          "us-buffalo-literacy",
+          "ca-hamilton-food"
+        ],
+        "cases_with_good_first": [
+          "ca-hamilton-food"
+        ],
+        "good_ranks": {
+          "us-buffalo-literacy": [
+            3
+          ],
+          "ca-hamilton-food": [
+            1
+          ]
+        }
+      },
+      "reserved": {
+        "case_count": 3,
+        "fixed_slots": 15,
+        "counts": {
+          "blocked": 5,
+          "poor": 8,
+          "conditional": 2
+        },
+        "good_at_5": 0.0,
+        "cases_with_good": [],
+        "cases_with_good_first": [],
+        "good_ranks": {}
+      }
+    }
+  },
+  "calibration": {
+    "before": {
+      "good": {
+        "count": 10,
+        "off_topic": 5,
+        "mean_score": 3.47
+      },
+      "poor": {
+        "count": 28,
+        "off_topic": 23,
+        "mean_score": 1.9
+      },
+      "conditional": {
+        "count": 9,
+        "off_topic": 5,
+        "mean_score": 2.83
+      },
+      "blocked": {
+        "count": 43,
+        "off_topic": 37,
+        "mean_score": 1.52
+      }
+    },
+    "after": {
+      "good": {
+        "count": 10,
+        "off_topic": 1,
+        "mean_score": 5.18
+      },
+      "poor": {
+        "count": 28,
+        "off_topic": 20,
+        "mean_score": 2.46
+      },
+      "conditional": {
+        "count": 9,
+        "off_topic": 4,
+        "mean_score": 3.24
+      },
+      "blocked": {
+        "count": 43,
+        "off_topic": 31,
+        "mean_score": 1.85
+      }
+    }
+  }
+}

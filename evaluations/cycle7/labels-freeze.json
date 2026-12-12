@@ -1,0 +1,6 @@
+{
+  "file": "labels.json",
+  "sha256": "bc1030960fdb3cbfb886a6daf456f1e0eb2956a9563f56ba1a14b42f9adba922",
+  "independent_agent": true,
+  "scores_ranks_arms_hidden_before_grading": true
+}

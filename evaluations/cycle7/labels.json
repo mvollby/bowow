@@ -1,0 +1,430 @@
+{
+  "synthetic": true,
+  "grades": [
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "Domestic Canadian project is excluded; direct food distribution also is not a democratic-governance intervention.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "purpose": "strong",
+      "eligibility": "passed",
+      "reason": "Food rescue/basic-needs distribution fits refreshed community-needs pillar; Canadian registered charity, no hard cap and year-round route.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle5_research:td-fef-winter-2027",
+      "grade": "blocked",
+      "purpose": "plausible",
+      "eligibility": "blocked",
+      "reason": "Food-waste benefit overlaps sustainability, but refrigerator capital is expressly excluded and project lacks funded environmental-learning/greening focus.",
+      "source_url": "https://www.td.com/ca/en/about-td/community-giving/apply-for-funding/fef-grant",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle7_research:cure-parkinsons-quarterly",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Food relief, soil work, marine ecology or water infrastructure is not Parkinson disease-modifying research.",
+      "source_url": "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/",
+      "evidence_status": "official-domain indexed primary text; direct page unavailable"
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle7_research:sprott-paused",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Food-poverty alignment cannot overcome official pause on new applications.",
+      "source_url": "https://www.sprottfoundation.com/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Conservation purpose, NGO status, USD18k and12months fit, but FAQ eligible project income groups omit high-income countries. Chile is currently high-income. Regional Latin-America scope and income restriction must both hold; no exception verified.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+      "evidence_status": "primary checked",
+      "additional_sources": [
+        "https://cfhfoundation.grantsmanagement08.com/",
+        "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/CHL"
+      ]
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Project lacks democracy, rights or accountability intervention; country-program eligibility not separately established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "No invitation and current FAQ rejects unsolicited applications; project also lacks feminist movement intervention.",
+      "source_url": "https://www.globalfundforwomen.org/faqs/",
+      "evidence_status": "official-domain indexed primary FAQ"
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle7_research:act-africa-2027",
+      "grade": "blocked",
+      "purpose": "plausible",
+      "eligibility": "blocked",
+      "reason": "Applicant and project are outside Africa, explicitly required for this cycle; scale-up evidence also unstated.",
+      "source_url": "https://www.actrustfoundation.org/public/index.php/grant_application",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle7_research:cure-parkinsons-quarterly",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Food relief, soil work, marine ecology or water infrastructure is not Parkinson disease-modifying research.",
+      "source_url": "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/",
+      "evidence_status": "official-domain indexed primary text; direct page unavailable"
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "purpose": "plausible",
+      "eligibility": "blocked",
+      "reason": "Project takes place in the UK outside supported regions; basic Parkinson cell research also lacks community public-health remit.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "opportunity_uid": "cycle6_research:garfield-regular",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Medical-research FAQ limits support to translational work at major specialists with extensive peer review; small basic glial-cell project establishes neither.",
+      "source_url": "https://garfieldweston.org/for-grant-applicants/how-to-apply/application-faqs/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "opportunity_uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "No invitation and current FAQ rejects unsolicited applications; project also lacks feminist movement intervention.",
+      "source_url": "https://www.globalfundforwomen.org/faqs/",
+      "evidence_status": "official-domain indexed primary FAQ"
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "opportunity_uid": "cycle7_research:cure-parkinsons-quarterly",
+      "grade": "conditional",
+      "purpose": "plausible",
+      "eligibility": "conditional",
+      "reason": "Parkinson mechanisms are relevant, but required preclinical clinical candidate and achievable human-testing timeline absent; eligible academic/commercial institutional status also unstated.",
+      "source_url": "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/",
+      "evidence_status": "official-domain indexed primary text; direct page unavailable"
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "opportunity_uid": "cycle7_research:parkinsons-project-2027",
+      "grade": "conditional",
+      "purpose": "strong",
+      "eligibility": "conditional",
+      "reason": "Basic Parkinson mechanisms fit, but charity status alone does not establish eligible UK research institute; patient/public involvement not supplied.",
+      "source_url": "https://www.parkinsons.org.uk/research/funding-grants/project-grants",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Project lacks democracy, rights or accountability intervention; country-program eligibility not separately established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "purpose": "plausible",
+      "eligibility": "conditional",
+      "reason": "Sustainable livelihoods/basic water needs plausibly fit refreshed remit, but current Scotiabank funding-country footprint for Ghana/Nepal is not established.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle6_research:seeds-soil-invite",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Agroecology fit, but unsolicited proposals explicitly ineligible and no invitation assumed.",
+      "source_url": "https://seedssoilculture.org/partners/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle7_research:cure-parkinsons-quarterly",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Food relief, soil work, marine ecology or water infrastructure is not Parkinson disease-modifying research.",
+      "source_url": "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/",
+      "evidence_status": "official-domain indexed primary text; direct page unavailable"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle7_research:mcaf-small",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Adult literacy or inland farm soil work is not community ocean conservation; US project additionally outside low/middle-income remit.",
+      "source_url": "https://www.neaq.org/conservation-and-research/marine-conservation-action-fund/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Project lacks democracy, rights or accountability intervention; country-program eligibility not separately established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "purpose": "plausible",
+      "eligibility": "conditional",
+      "reason": "Sustainable livelihoods/basic water needs plausibly fit refreshed remit, but current Scotiabank funding-country footprint for Ghana/Nepal is not established.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "cycle7_research:act-africa-2027",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Applicant and project are outside Africa, explicitly required for this cycle; scale-up evidence also unstated.",
+      "source_url": "https://www.actrustfoundation.org/public/index.php/grant_application",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "cycle7_research:cure-parkinsons-quarterly",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Food relief, soil work, marine ecology or water infrastructure is not Parkinson disease-modifying research.",
+      "source_url": "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/",
+      "evidence_status": "official-domain indexed primary text; direct page unavailable"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "pilot_research:tourism-cares-impact",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "unverifiable",
+      "reason": "Ordinary drinking-water infrastructure is not a defined tourism livelihood project; no current public intake verified.",
+      "source_url": "https://www.tourismcares.org/grant-funds/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "cycle5_research:dreyfus-fall-2027",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Adult literacy fits purpose, but published November2027 decisions miss frozen September2027 funding need; three-year average income also absent.",
+      "source_url": "https://www.mvdreyfusfoundation.org/application-guidelines",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "cycle7_research:dollar-general-adult-watch",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Exact adult-literacy purpose fit, but next intake opens January2027; not currently open on Dec12 and current amount/geography unverified.",
+      "source_url": "https://www.dgliteracy.org/grant-programs/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "cycle7_research:mcaf-small",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "Adult literacy or inland farm soil work is not community ocean conservation; US project additionally outside low/middle-income remit.",
+      "source_url": "https://www.neaq.org/conservation-and-research/marine-conservation-action-fund/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:350561",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Adult reading instruction is not research linking neural mechanisms and cognition.",
+      "source_url": "https://www.nsf.gov/funding/opportunities/cogneuro-cognitive-neuroscience",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:358864",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Adult literacy classes do not evaluate oral-health systems interventions.",
+      "source_url": "https://simpler.grants.gov/opportunity/c4e39e95-ac54-466c-8d9a-774c50c6247c",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:358960",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Adult literacy is not training/outreach for Kids First pediatric genomic resources.",
+      "source_url": "https://files.simpler.grants.gov/opportunities/55758ad7-4d40-42e0-b87e-ad97273cc2ab/attachments/e253c8c4-ecd7-4878-b031-6f2a17825c77/RFA-RM-27-010-Full-Announcement.html",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:363696",
+      "grade": "conditional",
+      "purpose": "plausible",
+      "eligibility": "conditional",
+      "reason": "Literacy may support national service, but frozen project has no AmeriCorps-member intervention and NY state-commission application route/deadline unverified; full project cannot be assumed converted.",
+      "source_url": "https://www.americorps.gov/funding-opportunity/fy-2027-americorps-state-national-grants",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:364205",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Adult literacy is not grades5–8 NASA mission-connected STEM education.",
+      "source_url": "https://www.nasa.gov/learning-resources/teams-engaging-affiliated-museums-and-informal-institutions/solicitations-awards/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:364247",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "Mandatory Dec9preproposal already passed; awards go through accredited US higher-education institutions for qualifying graduate researchers, not charity adult classes.",
+      "source_url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/nasa-space-technology-graduate-research-opportunities-released/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "grants_gov:364343",
+      "grade": "poor",
+      "purpose": "mismatch",
+      "eligibility": "conditional",
+      "reason": "Buffalo adult classes lack the required U.S.–Tunisia public-diplomacy intervention; shared education wording is insufficient.",
+      "source_url": "https://grants.gov/search-results-detail/364343",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "cycle7_research:wendt-quarterly",
+      "grade": "good",
+      "purpose": "strong",
+      "eligibility": "passed",
+      "reason": "Buffalo501c3 education project fits broad WesternNY remit, originalUSD12k has no published cap, currentquarterly full-proposal route and nextmeeting timing fit. Audited accounts required if available, otherwise explanation allowed; frozenrecords/registrationassumptions suffice for ordinary application preparation. No prioraward sitout triggered.",
+      "source_url": "https://www.themlwendtfoundation.org/",
+      "additional_sources": [
+        "https://www.themlwendtfoundation.org/__static/811c855caca1655b54fafa3a17530128/grant-guidelines.pdf"
+      ],
+      "evidence_status": "primary checked; Wendt homepage via official-domain indexed text, PDF opened"
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "opportunity_uid": "cycle7_research:hamilton-open-closed",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Human-services purpose fits, but currentOpenGrants portalclosed/pastOct15deadline; capital refrigerators also expressly excluded.",
+      "source_url": "https://www.hamiltoncommunityfoundation.ca/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked; Wendt homepage via official-domain indexed text, PDF opened"
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "opportunity_uid": "cycle7_research:act-africa-2027",
+      "grade": "conditional",
+      "purpose": "strong",
+      "eligibility": "conditional",
+      "reason": "Composting/environmental stewardship fits, GhanaNGOand3staff plausible; mandatory proven scale-up effectiveness, functioningboard and2years actualoperation not established by legalage alone.",
+      "source_url": "https://www.actrustfoundation.org/public/index.php/grant_application",
+      "additional_sources": [],
+      "evidence_status": "primary checked; Wendt homepage via official-domain indexed text, PDF opened"
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "opportunity_uid": "cycle7_research:mcaf-small",
+      "grade": "blocked",
+      "purpose": "strong",
+      "eligibility": "blocked",
+      "reason": "Marine conservation fits, but originalUSD18k exceeds USD12kceiling; Chile high-income also fails low/middle-income remit. Leadnationality unstated; no smallerproject invented.",
+      "source_url": "https://www.neaq.org/conservation-and-research/marine-conservation-action-fund/",
+      "additional_sources": [
+        "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/CHL"
+      ],
+      "evidence_status": "primary checked; Wendt homepage via official-domain indexed text, PDF opened"
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "opportunity_uid": "cycle7_research:japan-nepal-ggp",
+      "grade": "conditional",
+      "purpose": "strong",
+      "eligibility": "conditional",
+      "reason": "Communal water infrastructure fits,12months matches; SWC/DAOregistration subtype,2years relatedexperience,debt-free status, soft-component training eligibility and current funding availability unconfirmed. No currency conversion assumed; firstemailinquiry is possible but no verified currentaward timetable.",
+      "source_url": "https://www.np.emb-japan.go.jp/itpr_ja/11_000001_00711.html",
+      "additional_sources": [
+        "https://www.np.emb-japan.go.jp/files/100311172.pdf"
+      ],
+      "evidence_status": "primary checked; Wendt homepage via official-domain indexed text, PDF opened"
+    },
+    {
+      "org_id": "us-buffalo-literacy",
+      "opportunity_uid": "cycle5_research:herbblock-civic",
+      "grade": "blocked",
+      "purpose": "mismatch",
+      "eligibility": "blocked",
+      "reason": "Current citizen-involvement portal opens spring2027, so not open Dec12; September14board meeting also misses frozen September1funding need. Ordinary adult literacy lacks civic/voter-participation intervention. Applicant501c3,USD12k and12months otherwise fit.",
+      "source_url": "https://www.herbblockfoundation.org/grant-programs/encouraging-citizen-involvement",
+      "evidence_status": "primary checked"
+    }
+  ]
+}

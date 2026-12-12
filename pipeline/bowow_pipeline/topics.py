@@ -30,11 +30,20 @@ from __future__ import annotations
 
 import math
 import re
+import unicodedata
 from collections import Counter
 
 # Phrases, deliberately. A concept fires on a phrase a funder would actually
 # write, never on a single ambiguous word that can appear incidentally.
 CONCEPTS: dict[str, tuple[str, ...]] = {
+    "education": ("education", "educational activities", "learning opportunities"),
+    "digital inclusion": ("digital inclusion", "digital skills", "digital literacy", "online public services"),
+    "basic needs": ("basic needs", "poverty relief", "poverty alleviation", "household essentials", "winter clothing"),
+    "social participation": ("social participation", "community participation", "social inclusion"),
+    "peacebuilding": ("peacebuilding", "peace building", "conflict resolution", "construccion de paz", "construcción de paz"),
+    "sustainable tourism": ("sustainable tourism", "community tourism", "ecotourism", "turismo sostenible", "turismo comunitario"),
+    "social enterprise": ("social entrepreneurship", "social enterprise", "community enterprise", "emprendimiento social"),
+    "language education": ("bilingualism", "language education", "english training", "bilinguismo", "bilingüismo"),
     "student aid": (
         "bursary", "bursaries", "scholarship", "tuition", "financial aid",
         "student aid", "student award", "entrance award", "student financial",
@@ -81,11 +90,43 @@ CONCEPTS: dict[str, tuple[str, ...]] = {
         "arts", "culture", "heritage", "museum", "festival", "artistic",
     ),
     "health": ("health", "wellness", "mental health", "wellbeing"),
-    "food security": ("food security", "nutrition", "food bank", "local food"),
+    "food security": ("food security", "nutrition", "food bank", "local food", "hunger relief",
+        "food rescue", "food redistribution", "food access", "basic needs food"),
     "environment": (
         "environment", "climate", "conservation", "biodiversity", "emissions",
+        "environmental education", "habitat restoration", "native habitat",
+        "native plants", "pollinator planting", "medio ambiente", "educacion ambiental",
+    ),
+    "community improvement": (
+        "community quality of life", "quality of life in a community",
+        "community garden", "public neighborhood", "community workshops",
+        "community improvement", "civic", "jardin comunitario",
     ),
 }
+
+# Directional narrower activity -> explicitly broader remit, with half credit.
+# This expresses compatibility, not evidence of achieved outcomes or eligibility.
+BROADER_CONCEPTS = {
+    "learning support": {"education"},
+    "language education": {"education"},
+    "digital inclusion": {"education", "social participation"},
+    "food security": {"basic needs"},
+}
+
+
+def hierarchical_matches(org_concepts: set[str], grant_concepts: set[str]) -> dict[str, set[str]]:
+    """Direct broader-remit links only; research requires a research activity.
+
+    No reverse inference, transitive expansion, or employment outcome is assumed.
+    Caller title and source-backed purpose checks remain authoritative.
+    """
+    if "research" in grant_concepts and "research" not in org_concepts:
+        return {}
+    return {concept: parents & grant_concepts
+            for concept, parents in BROADER_CONCEPTS.items()
+            if concept in org_concepts and concept not in grant_concepts
+            and parents & grant_concepts}
+
 
 # Words carrying no topical signal in this corpus. Without these, every
 # programme looks similar to every other because they all say "funding".
@@ -111,18 +152,22 @@ def _stem(word: str) -> str:
     return word
 
 
+def _normalized(text: str) -> str:
+    return unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode("ascii")
+
+
 def tokenize(text: str) -> list[str]:
-    words = re.findall(r"[a-z]+", (text or "").lower())
+    words = re.findall(r"[a-z]+", _normalized(text or ""))
     return [_stem(w) for w in words if len(w) > 2 and w not in STOPWORDS]
 
 
 def concepts_for(*texts: str) -> set[str]:
     """Concepts present in the text, matched on whole phrases."""
-    blob = " " + re.sub(r"[^a-z]+", " ", " ".join(t or "" for t in texts).lower()) + " "
+    blob = " " + re.sub(r"[^a-z]+", " ", _normalized(" ".join(t or "" for t in texts))) + " "
     found = set()
     for concept, phrases in CONCEPTS.items():
         for phrase in phrases:
-            if f" {phrase} " in blob:
+            if f" {_normalized(phrase)} " in blob:
                 found.add(concept)
                 break
     return found
@@ -176,12 +221,19 @@ def similarity(index: TopicIndex, org_text: str, grant_text: str) -> tuple[float
     org_concepts = concepts_for(org_text)
     grant_concepts = concepts_for(grant_text)
     shared = org_concepts & grant_concepts
+    # Broad educational remit words in a research programme do not establish
+    # compatibility with community teaching. Keep lexical evidence and existing
+    # specialist checks, but do not award the new broad concept agreement.
+    if "research" in grant_concepts and "research" not in org_concepts:
+        shared -= {"education"}
 
     vec_org = index.vector(org_text)
     vec_grant = index.vector(grant_text)
     cosine = index.cosine(vec_org, vec_grant)
 
-    concept_score = len(shared) / len(org_concepts) if org_concepts else 0.0
+    broader = hierarchical_matches(org_concepts, grant_concepts)
+    concept_score = ((len(shared) + 0.5 * len(broader)) / len(org_concepts)
+                     if org_concepts else 0.0)
     score = min(1.0, 0.65 * concept_score + 0.35 * min(1.0, cosine * 3))
 
     if shared:
@@ -189,6 +241,10 @@ def similarity(index: TopicIndex, org_text: str, grant_text: str) -> tuple[float
         terms = index.shared_terms(vec_org, vec_grant)
         if terms:
             why += f" (wording in common: {', '.join(terms)})"
+    elif broader:
+        links = [f"{child} within {', '.join(sorted(parents))}"
+                 for child, parents in sorted(broader.items())]
+        why = "broader remit compatibility: " + "; ".join(links)
     elif cosine > 0.08:
         terms = index.shared_terms(vec_org, vec_grant)
         why = (f"loosely related wording: {', '.join(terms)}" if terms

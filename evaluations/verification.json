@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "local_tests": {
+    "command": "python3 -m pytest tests -q",
+    "working_directory": "pipeline",
+    "passed": 252,
+    "duration_seconds": 9.13
+  },
+  "offline_replays": {
+    "command": "python3 evaluations/verify.py",
+    "verified": [
+      "cycle6_original",
+      "cycle7_baseline",
+      "cycle7_code_only",
+      "cycle7_source_enriched"
+    ],
+    "all_displayed_pairs_graded": true,
+    "profiles_unchanged": true
+  },
+  "remote_ci": "Not claimed; inspect GitHub Actions after pushing.",
+  "publication_review": "cycle7/publication-review.json",
+  "scope": "No runtime databases, documents or credentials included."
+}

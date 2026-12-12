@@ -1,0 +1,5927 @@
+{
+  "as_of": "2026-12-11",
+  "corpus_count": 258,
+  "cases": [
+    {
+      "org_id": "us-tucson-literacy",
+      "name": "Desert Pages Collective",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle6_research:tfcu-gives-monthly",
+          "title": "TFCU Gives monthly donation requests",
+          "score": 7.5,
+          "failed": [],
+          "unknown": [],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.5,
+              "explanation": "the funder explicitly permits unrestricted project purposes; this establishes topic compatibility, not project quality or eligibility"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:350561",
+          "title": "Cognitive Neuroscience (CogNeuro)",
+          "score": 4.9,
+          "failed": [],
+          "unknown": [
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.34846430610127455,
+              "explanation": "shares learning support with your programs (wording in common: language)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "52 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358960",
+          "title": "Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 28 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358864",
+          "title": "Community-Based Participatory Research to Advance Data and Practice Transformation (ADAPT) for Optimizing Oral Health for All (UG3/UH3 Clinical Trial Optional)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Community-Based Participatory Research to Advance Data and Practice Transformation (ADAPT) for Optimizing Oral Health for All (UG3/UH3 Clinical Trial Optional)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "706 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358959",
+          "title": "Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 28 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358935",
+          "title": "Institutional Network Award for Promoting Kidney, Urologic, and Hematologic Research Training (U2C - Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Institutional Network Award for Promoting Kidney, Urologic, and Hematologic Research Training (U2C - Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "532 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:359945",
+          "title": "Using Archived Data and Specimen Collections to Advance Maternal and Pediatric HIV/AIDS Research (R21 CT Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Using Archived Data and Specimen Collections to Advance Maternal and Pediatric HIV/AIDS Research (R21 CT Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "679 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358855",
+          "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 3 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:360551",
+          "title": "George M. O&rsquo;Brien Urology Cooperative Research Centers Program (U54 Clinical Trial Optional)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: George M. O&rsquo;Brien Urology Cooperative Research Centers Program (U54 Clinical Trial Optional)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "52 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:361050",
+          "title": "Centers for Structural Biology of HIV and Other Infectious Diseases (U54 Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Centers for Structural Biology of HIV and Other Infectious Diseases (U54 Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 8000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "168 days to prepare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "name": "Prairie Welcome Neighbours",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle5_research:td-fef-winter-2027",
+          "title": "TD Friends of the Environment Foundation winter2027",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.06509268182034997,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 4 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfw",
+          "title": "Global Fund for Women",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "name": "Voces del Barrio Caribe",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 4.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.5855426046053839,
+              "explanation": "shares community improvement with your programs (wording in common: accountability, civic, independent)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 4.4,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.37822256398868725,
+              "explanation": "shares youth with your programs (wording in common: publish, youth, community)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0038796334701503,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.02516295854298571,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:kusanone-colombia",
+          "title": "Japan KUSANONE Colombia community capital/equipment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Deadline",
+              "no deadline published"
+            ],
+            [
+              "Requested amount",
+              "award and project currencies need verification or conversion"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.019631054324961292,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.006196755318735149,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.007527777030942835,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "name": "Highland Water Neighbours",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle6_research:japan-kenya-ggp",
+          "title": "Grassroots Human Security Projects Kenya",
+          "score": 7.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.13150170277927936,
+              "explanation": "loosely related wording: rainwater, tank, water"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "51 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:netfund-no-open",
+          "title": "Environmental management grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.04886517347355856,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "name": "Aire Digital Doorway",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle6_research:awards-all-england",
+          "title": "National Lottery Awards for All England",
+          "score": 1.1,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.03208530851124117,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 9000 GBP fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:garfield-regular",
+          "title": "Regular Grants",
+          "score": 1.1,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.059731960379632854,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 9000 GBP fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.009037436966919905,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.007002466416599773,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.011310222851144315,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.011885839083600894,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "name": "Les Roues Partagees",
+      "split": "development",
+      "top10": [
+        {
+          "uid": "cycle6_research:macif-territorial",
+          "title": "Soutien aux projets d’innovation sociale",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0776776870011122,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.013869447461027633,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "name": "Mesa Youth Music Room",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "grants_gov:364205",
+          "title": "Fiscal Year 2027 Teams Engaging Affiliated Museums and Informal Institutions (TEAM II) STEM Innovator",
+          "score": 5.8,
+          "failed": [],
+          "unknown": [
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.6886807130275469,
+              "explanation": "shares youth with your programs (wording in common: youth, education)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "52 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:361169",
+          "title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+          "score": 5.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.6897607180916636,
+              "explanation": "shares youth with your programs (wording in common: youth, education)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 0.8,
+              "explanation": "matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 20 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:kroger-community",
+          "title": "Kroger local charitable donation requests",
+          "score": 4.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.6740935762465108,
+              "explanation": "shares youth with your programs (wording in common: youth, education)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 4.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.6773346536047078,
+              "explanation": "shares youth with your programs (wording in common: youth, education)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:325599",
+          "title": "U.S. Embassy Praia Ambassador&rsquo;s Special Self-Help (SSH) Program",
+          "score": 5.8,
+          "failed": [],
+          "unknown": [
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.7485269390286794,
+              "explanation": "shares youth with your programs (wording in common: household, income, youth)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358960",
+          "title": "Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 28 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358864",
+          "title": "Community-Based Participatory Research to Advance Data and Practice Transformation (ADAPT) for Optimizing Oral Health for All (UG3/UH3 Clinical Trial Optional)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Community-Based Participatory Research to Advance Data and Practice Transformation (ADAPT) for Optimizing Oral Health for All (UG3/UH3 Clinical Trial Optional)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "706 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358959",
+          "title": "Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 28 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:358935",
+          "title": "Institutional Network Award for Promoting Kidney, Urologic, and Hematologic Research Training (U2C - Clinical Trial Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Institutional Network Award for Promoting Kidney, Urologic, and Hematologic Research Training (U2C - Clinical Trial Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "532 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "grants_gov:359945",
+          "title": "Using Archived Data and Specimen Collections to Advance Maternal and Pediatric HIV/AIDS Research (R21 CT Not Allowed)",
+          "score": 1.2,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "the title specifies biomedical research, but the organization profile does not describe that work; title evidence: Using Archived Data and Specimen Collections to Advance Maternal and Pediatric HIV/AIDS Research (R21 CT Not Allowed)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": 1.0,
+              "explanation": "requested 10000 USD fits the published award range"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": 1.0,
+              "explanation": "no matching funds required"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "679 days to prepare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "name": "Riverbend Accessible Arts",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 4.8,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.7988892071603609,
+              "explanation": "shares arts culture with your programs (wording in common: arts, workshop)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 4.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.65,
+              "explanation": "shares arts culture with your programs"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:td-fef-winter-2027",
+          "title": "TD Friends of the Environment Foundation winter2027",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.011886989657955094,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.3,
+              "explanation": "only 4 days left, very tight for a full application"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.011539526839978703,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.008941157703912838,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.014441552470534311,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.07596374933244605,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfw",
+          "title": "Global Fund for Women",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "name": "Raices Cafeteras",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 4.7,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.6780899011172564,
+              "explanation": "shares environment with your programs (wording in common: conservation)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 4.1,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.10845726966765441,
+              "explanation": "loosely related wording: farmer, women"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 4.1,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.13329125128350128,
+              "explanation": "loosely related wording: agroecology, soil"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:kusanone-colombia",
+          "title": "Japan KUSANONE Colombia community capital/equipment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Deadline",
+              "no deadline published"
+            ],
+            [
+              "Requested amount",
+              "award and project currencies need verification or conversion"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "name": "Coastal Justice Table",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "cycle6_research:japan-kenya-ggp",
+          "title": "Grassroots Human Security Projects Kenya",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.017482448055631226,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "51 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.09937572003145635,
+              "explanation": "loosely related wording: right, human"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:netfund-no-open",
+          "title": "Environmental management grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.04854694571777955,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.004353127695729894,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.053066349993705485,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.006953045283579961,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.00844651303603871,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "br-recife-reading",
+      "name": "Pontes de Leitura Recife",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "cycle6_research:fundo-brasil-workers",
+          "title": "Fortalecendo Trabalhadores Informais na Luta por Direitos2027",
+          "score": 7.9,
+          "failed": [],
+          "unknown": [],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.7600627500570629,
+              "explanation": "shares learning support with your programs (wording in common: library, child, literacy)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "56 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0027933320907767285,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0033837943551979104,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.005404774917375452,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.006565684521611789,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "name": "Sakhi Learning Circle",
+      "split": "reserved",
+      "top10": [
+        {
+          "uid": "cycle6_research:azim-premji-regular",
+          "title": "Regular grants for vulnerable communities",
+          "score": 7.8,
+          "failed": [],
+          "unknown": [],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.8087664642078125,
+              "explanation": "shares health, youth with your programs (wording in common: girl, adolescent, health)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:scotiarise",
+          "title": "ScotiaRISE community investment",
+          "score": 4.4,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.36799725937942307,
+              "explanation": "shares youth with your programs (wording in common: group, education, through)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:cfh-recurring",
+          "title": "Conservation, Food and Health Foundation concept grant",
+          "score": 4.3,
+          "failed": [],
+          "unknown": [
+            [
+              "Application route",
+              "intake needs verification: recurring_window"
+            ],
+            [
+              "Deadline",
+              "recurring window does not verify a year-specific deadline"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.33942945734255076,
+              "explanation": "shares health with your programs (wording in common: health)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:global-women-invite",
+          "title": "Gender justice funding invitation route",
+          "score": 4.5,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": false,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.44996796224413455,
+              "explanation": "shares health with your programs (wording in common: menstrual, health)"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle5_research:ned-democracy-2027",
+          "title": "Democracy, human rights and independent media grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.013194191448839373,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "no published award range to compare with your request"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 0.7,
+              "explanation": "47 days left, tight but workable"
+            }
+          ]
+        },
+        {
+          "uid": "cycle4_research:portland-garden-2027",
+          "title": "Portland Garden Club 2027 Community Grants",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.02121754572262524,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": 1.0,
+              "explanation": "63 days to prepare"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:awesome-dragon",
+          "title": "Awesome Foundation Dragon Dreaming Community Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.00751540046695635,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "cycle6_research:seeds-soil-invite",
+          "title": "Seeds Soil and Culture Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Application route",
+              "intake needs verification: Invitation only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:gfcf",
+          "title": "Global Fund for Community Foundations",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: program_status_unverified"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.009129658362085971,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        },
+        {
+          "uid": "pilot_research:ggf",
+          "title": "Global Greengrants Fund",
+          "score": 1.0,
+          "failed": [],
+          "unknown": [
+            [
+              "Geography",
+              "the funder does not state a region"
+            ],
+            [
+              "Applicant type",
+              "eligibility not resolved to a category"
+            ],
+            [
+              "Application route",
+              "intake needs verification: invitation_only"
+            ],
+            [
+              "Deadline",
+              "no deadline published"
+            ]
+          ],
+          "off_topic": true,
+          "components": [
+            {
+              "name": "topic",
+              "weight": 0.35,
+              "score": 0.0,
+              "explanation": "nothing in this programme matches your stated program areas"
+            },
+            {
+              "name": "award_size",
+              "weight": 0.2,
+              "score": null,
+              "explanation": "project and award currencies are not comparable"
+            },
+            {
+              "name": "precedent",
+              "weight": 0.25,
+              "score": null,
+              "explanation": "no award history on file for this funder"
+            },
+            {
+              "name": "operational",
+              "weight": 0.15,
+              "score": null,
+              "explanation": "the funder states neither match nor partner rules"
+            },
+            {
+              "name": "timing",
+              "weight": 0.05,
+              "score": null,
+              "explanation": "no valid deadline published"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

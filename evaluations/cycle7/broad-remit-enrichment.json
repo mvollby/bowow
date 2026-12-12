@@ -1,0 +1,35 @@
+{
+  "as_of_date": "2026-12-12",
+  "method": "Independent whole-program primary-source check. No rankings, grades or topic modifications inspected. Direct opens failed; current official homepage and linked current grant-guidelines PDF were available in web search indexed primary text. Excluded older2022 postal instructions.",
+  "uid": "cycle7_research:wendt-quarterly",
+  "patch": {
+    "field_provenance": {
+      "purpose_scope": {
+        "value": "unrestricted",
+        "source_url": "https://www.themlwendtfoundation.org/",
+        "snippet": "There is no one area the Foundation focuses on in its gifts."
+      }
+    }
+  },
+  "evidence": {
+    "source_url": "https://www.themlwendtfoundation.org/",
+    "exact_quote": "There is no one area the Foundation focuses on in its gifts.",
+    "interpretation": "Explicit broad charitable cause remit supports a compatibility baseline for purpose only. This is not an unrestricted grant-use guarantee or legal eligibility approval."
+  },
+  "constraints_preserved": [
+    "Western New York regional scope",
+    "IRS501c3 status",
+    "Full application, no letters of intent",
+    "Quarterly deadlines and review, prior award three-year wait",
+    "Required budget, IRS determination, board list and audited accounts if available or explanation"
+  ],
+  "cost_review": {
+    "sources_reviewed": [
+      "https://www.themlwendtfoundation.org/",
+      "https://www.themlwendtfoundation.org/__static/811c855caca1655b54fafa3a17530128/grant-guidelines.pdf"
+    ],
+    "no_operating_cost_exclusion_found": true,
+    "no_direct_teaching_fee_exclusion_found": true,
+    "conclusion": "The official homepage and current linked application guidelines reviewed contain no mandatory exclusion of operating costs or tutor/direct teaching fees. Guidelines request a detailed budget for a specific project or program. This absence does not guarantee approval of every budget line; ordinary trustee review remains. No invented no-salaries restriction should be added."
+  }
+}

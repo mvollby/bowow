@@ -328,9 +328,11 @@ labelled items inside a top five is a thin number, and the report says what
 fraction of each top-k was actually labelled rather than presenting the ratio
 on its own.
 
-Current state: 13 seed pairs across 6 organizations, gates clean at 0 false
-accepts and 0 false rejects. Those precision figures are a tripwire, not a
-result.
+Historical seed-harness snapshot: 13 seed pairs across 6 organizations, with
+0 false accepts and 0 false rejects in that tiny seed set. These are a
+regression tripwire, not current matching accuracy. The separate synthetic
+cycles 6–7 and their independently graded failures are documented in
+[the release notes](../docs/evaluation-notes.md).
 
 ## Findings that should change the plan
 
@@ -389,16 +391,17 @@ exception. Header names are normalized per row.
 
 ## Known limits
 
-- `partner_required` is never populated. Grants.gov does not express it, so it
-  stays `None`, meaning unknown rather than false. The matcher must treat the
-  two differently.
+- Government adapters often leave `partner_required` unset. Some curated
+  evaluation records provide it; missing values remain unknown, not false.
 - Currencies are stored as listed and never converted.
-- Both adapters cover government sources. The foundation long tail, which is
-  the hard part, is untouched.
+- Automated adapters primarily cover government sources. A small foundation
+  sample was curated for evaluation; broad automated foundation discovery is
+  unfinished.
 - SQLite, single process, no scheduler. Postgres with pgvector plus a scheduler
   is the Phase 2 move.
-- `export` writes the JSON shape `results.js` expects, but the front end has
-  not been pointed at it.
+- `results.js` uses a generated static export as fallback and calls the local
+  API when a saved profile exists. Static-only hosting cannot run the Python
+  API and does not apply all backend checks.
 
 ## Sources
 
@@ -407,3 +410,18 @@ Canadian data is Proactive Disclosure of Grants and Contributions, dataset
 `432527ab-7aac-45b5-81d6-7597107a7013`, published under the Open Government
 Licence, which requires attribution. Both are polled politely with a
 descriptive User-Agent and backoff.
+
+## Project-aware experimental matching (evaluation cycles 4–7)
+
+The core remains a deterministic rule/lexical prototype. New organization fields are `project` and `applicant_details` dictionaries. The API validates them and SQLite persists them as JSON with backward-compatible migrations.
+
+- `project`: country, region, county, municipality/locality, summary, activities, beneficiaries/beneficiary countries, requested amount/total budget/currency, categorized costs, dates/duration, cofunding and partners; optional `outcomes` and `scale` (`local`, `regional`, `national`, `international`).
+- `applicant_details`: legal/public charity status, legal years, paid staff, annual expenses, annual income, three-year average income, currency, memberships, invited/nominated status, unrelated board member count and external-audit-budget confirmation. One-year income is never substituted for a three-year average.
+- Opportunity `requirements`: explicit field/operator/value rules with supporting URL and excerpt. Missing facts, unsupported rules or incomparable currencies remain unknown. Source excerpts stored in these manually curated rules are evidence pointers, not independently authenticated by the evaluator.
+- Optional `field_provenance.purpose_requirements`: source-backed AND/OR trees over activities, outcomes and scale. Missing/nonmatching free-text labels stay unknown; explicit contradictions affect purpose fit, not legal eligibility. Descriptive similarity does not confirm a mandatory purpose clause.
+
+The API preserves existing match fields and adds `recommendation_status`, `purpose_status`, purpose explanations/evidence and potential/needs-verification counts. `eligible` means no detected failed gate; it does **not** mean fully verified. Unknown purpose is separate from legal-gate uncertainty. The current results UI does not yet expose all the new fields. Low-fit results can still be returned; five results do not imply five suitable grants.
+
+Broader-remit topic links only give partial compatibility credit and preserve specialist-purpose guards. They do not translate arbitrary languages or establish legal eligibility. Some source snapshots save dual-currency caps and recurring intake windows as metadata without executable comparators. No currency conversion is assumed.
+
+The local profile API writes submitted text/context to SQLite. Selected document contents are not uploaded or parsed. The evaluation fixtures are fictional and deliberately separate from the runtime database. See [the release notes](../docs/evaluation-notes.md) before relying on scores.

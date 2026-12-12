@@ -1,0 +1,13 @@
+{
+  "uid": "cycle5_research:ned-democracy-2027",
+  "rule": {
+    "field": "project.country",
+    "operator": "not_in",
+    "value": [
+      "US"
+    ],
+    "source_url": "https://www.ned.org/apply-for-grant/en/",
+    "quote": "NED does not fund democracy-related projects proposing a program implemented in the U.S. or other established democracies"
+  },
+  "scope": "US project exclusion only. Do not exclude an applicant merely because it is based in the US."
+}

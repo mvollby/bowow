@@ -30,6 +30,7 @@ from urllib.parse import parse_qs, urlparse
 from .match import rank
 from .models import Org, mission_problem, slug
 from .store import Store
+from .requirements import validate_context
 
 MAX_BODY = 64 * 1024          # a profile is text; anything larger is a mistake
 MAX_MATCHES = 50
@@ -41,6 +42,26 @@ WEBSITE_RE = re.compile(r"^https?://[A-Za-z0-9.-]+\.[A-Za-z]{2,}(/\S*)?$")
 
 def _org_from_payload(payload: dict, existing: Org | None) -> tuple[Org | None, str]:
     """Build or update an Org from posted fields. Returns (org, error)."""
+    for key in ('program_summary', 'website', 'name', 'country', 'region', 'applicant_type'):
+        if key in payload and not isinstance(payload[key], str):
+            return None, f'{key} must be text'
+    country = payload.get('country', '').upper().strip()
+    if country and not re.fullmatch('[A-Z]{2}', country):
+        return None, 'country must be a two-letter country code'
+    applicant_type = payload.get('applicant_type', '')
+    if applicant_type and applicant_type not in ('Nonprofit', 'School', 'Higher education', 'Individual', 'Government', 'Tribal', 'For-profit', 'Other'):
+        return None, 'unsupported applicant_type'
+    contexts = {}
+    for section in ('project', 'applicant_details'):
+        if section in payload:
+            current = dict(getattr(existing, section)) if existing else {}
+            if not isinstance(payload[section], dict):
+                return None, f'{section} must be an object'
+            current.update(payload[section])
+            error = validate_context(current, section)
+            if error:
+                return None, error
+            contexts[section] = current
     summary = (payload.get("program_summary") or "").strip()
     website = (payload.get("website") or "").strip()
     name = (payload.get("name") or "").strip()
@@ -60,11 +81,16 @@ def _org_from_payload(payload: dict, existing: Org | None) -> tuple[Org | None, 
         existing = Org(
             org_id=f"web-{slug(label)[:40]}" or "web-profile",
             name=name or label,
-            country=(payload.get("country") or "CA").upper(),
+            country=country,
             region=(payload.get("region") or "").strip(),
-            applicant_type=(payload.get("applicant_type") or "Nonprofit"),
+            applicant_type=applicant_type,
         )
 
+    for key in ('country', 'region', 'applicant_type'):
+        if key in payload:
+            setattr(existing, key, country if key == 'country' else payload[key].strip())
+    for section, value in contexts.items():
+        setattr(existing, section, value)
     if summary:
         existing.mission = summary
     if website:
@@ -101,17 +127,26 @@ def _match_payload(store: Store, org: Org, limit: int, store_path: str = "") -> 
             "org_id": org.org_id, "name": org.name,
             "country": org.country, "region": org.region,
             "revenue": org.revenue,
-            "has_mission": bool(org.mission),
+            "has_mission": bool(org.mission or org.project.get("summary") or org.project.get("activities")),
+            "project": org.project, "applicant_details": org.applicant_details,
         },
         "screened": len(results),
         "eligible": len(eligible),
+        "verified_count": sum(not r.failed and not r.unknown for r in results),
+        "unknown_count": sum(not r.failed and bool(r.unknown) for r in results),
         "on_topic": sum(1 for r in eligible if not r.off_topic),
+        "potential_match_count": sum(r.recommendation_status == "potential_match" for r in results),
+        "needs_verification_count": sum(r.recommendation_status == "needs_verification" for r in results),
         "matches": [{
             "uid": r.opportunity.uid,
             "name": r.opportunity.title,
             "funder": r.opportunity.funder_name,
             "rating": r.rating,
             "off_topic": r.off_topic,
+            "recommendation_status": r.recommendation_status,
+            "purpose_status": r.purpose_status,
+            "purpose_reasons": r.purpose_reasons,
+            "purpose_evidence": r.purpose_evidence,
             "coverage": round(r.coverage, 2),
             "low": r.opportunity.amount_min,
             "high": r.opportunity.amount_max,
@@ -173,6 +208,8 @@ class Handler(SimpleHTTPRequestHandler):
                     "org_id": org.org_id, "name": org.name,
                     "website": org.website, "program_summary": org.mission,
                     "revenue": org.revenue, "region": org.region,
+                    "country": org.country, "applicant_type": org.applicant_type,
+                    "project": org.project, "applicant_details": org.applicant_details,
                 })
 
             if parsed.path == "/api/match":

@@ -1,0 +1,418 @@
+{
+  "as_of_date": "2026-12-12",
+  "created_at": "2026-12-12T19:50:39.973554+00:00",
+  "freeze_before_search": true,
+  "profiles": [
+    {
+      "org_id": "us-buffalo-literacy",
+      "name": "Lakefront Reading Steps",
+      "country": "US",
+      "region": "NY",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Provide free adult reading and writing classes for low-income adults in community centres.",
+      "beneficiaries": "Low-income adults",
+      "project": {
+        "country": "US",
+        "region": "NY",
+        "county": "Erie",
+        "municipality": "Buffalo",
+        "locality": "Buffalo",
+        "summary": "Provide free adult reading and writing classes for low-income adults in community centres.",
+        "activities": [
+          "adult literacy",
+          "community education"
+        ],
+        "beneficiaries": "Low-income adults",
+        "beneficiary_countries": [
+          "US"
+        ],
+        "requested_amount": 12000,
+        "total_budget": 25000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "tutor fees"
+          },
+          {
+            "category": "books"
+          },
+          {
+            "category": "venue rental"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 13000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "501c3",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false,
+        "public_charity_status": "509a1"
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    },
+    {
+      "org_id": "gb-sheffield-neuro",
+      "name": "Steel City Neural Research Trust",
+      "country": "GB",
+      "region": "England",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Conduct laboratory research on glial cell mechanisms in early Parkinson disease using cultured human cells.",
+      "beneficiaries": "Patients with Parkinson disease through future scientific knowledge",
+      "project": {
+        "country": "GB",
+        "region": "England",
+        "county": "South Yorkshire",
+        "municipality": "Sheffield",
+        "locality": "Sheffield",
+        "summary": "Conduct laboratory research on glial cell mechanisms in early Parkinson disease using cultured human cells.",
+        "activities": [
+          "biomedical research",
+          "Parkinson disease",
+          "cell biology"
+        ],
+        "beneficiaries": "Patients with Parkinson disease through future scientific knowledge",
+        "beneficiary_countries": [
+          "GB"
+        ],
+        "requested_amount": 45000,
+        "total_budget": 65000,
+        "currency": "GBP",
+        "costs": [
+          {
+            "category": "research technician salary"
+          },
+          {
+            "category": "laboratory reagents"
+          },
+          {
+            "category": "microscopy access"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 20000,
+        "cofunding_currency": "GBP",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_charity",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "GBP",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    },
+    {
+      "org_id": "ca-hamilton-food",
+      "name": "Harbour Pantry Exchange",
+      "country": "CA",
+      "region": "ON",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Collect surplus food and distribute free weekly food baskets to low-income households using refrigerated storage.",
+      "beneficiaries": "Low-income households",
+      "project": {
+        "country": "CA",
+        "region": "ON",
+        "county": "Hamilton",
+        "municipality": "Hamilton",
+        "locality": "Hamilton",
+        "summary": "Collect surplus food and distribute free weekly food baskets to low-income households using refrigerated storage.",
+        "activities": [
+          "food rescue",
+          "food security",
+          "poverty relief"
+        ],
+        "beneficiaries": "Low-income households",
+        "beneficiary_countries": [
+          "CA"
+        ],
+        "requested_amount": 18000,
+        "total_budget": 40000,
+        "currency": "CAD",
+        "costs": [
+          {
+            "category": "refrigerator equipment"
+          },
+          {
+            "category": "driver wages"
+          },
+          {
+            "category": "food safe supplies"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 22000,
+        "cofunding_currency": "CAD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_charity",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "CAD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    },
+    {
+      "org_id": "gh-tamale-soil",
+      "name": "Northern Soil Learning Association",
+      "country": "GH",
+      "region": "Northern",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Train smallholder farmers to compost crop waste and restore soil through local demonstration plots.",
+      "beneficiaries": "Smallholder farming households",
+      "project": {
+        "country": "GH",
+        "region": "Northern",
+        "county": "Tamale",
+        "municipality": "Tamale",
+        "locality": "Tamale",
+        "summary": "Train smallholder farmers to compost crop waste and restore soil through local demonstration plots.",
+        "activities": [
+          "agroecology",
+          "soil restoration",
+          "farmer training"
+        ],
+        "beneficiaries": "Smallholder farming households",
+        "beneficiary_countries": [
+          "GH"
+        ],
+        "requested_amount": 10000,
+        "total_budget": 16000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "trainer fees"
+          },
+          {
+            "category": "compost tools"
+          },
+          {
+            "category": "demonstration materials"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 6000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_ngo",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    },
+    {
+      "org_id": "cl-valdivia-marine",
+      "name": "Costa Viva Ciencia Comunitaria",
+      "country": "CL",
+      "region": "Los Rios",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Realizar investigacion de campo sobre la recuperacion de praderas marinas y compartir resultados con comunidades pesqueras.",
+      "beneficiaries": "Coastal fishers and marine biodiversity",
+      "project": {
+        "country": "CL",
+        "region": "Los Rios",
+        "county": "Valdivia",
+        "municipality": "Valdivia",
+        "locality": "Valdivia",
+        "summary": "Realizar investigacion de campo sobre la recuperacion de praderas marinas y compartir resultados con comunidades pesqueras.",
+        "activities": [
+          "marine ecology research",
+          "seagrass restoration",
+          "fisher knowledge"
+        ],
+        "beneficiaries": "Coastal fishers and marine biodiversity",
+        "beneficiary_countries": [
+          "CL"
+        ],
+        "requested_amount": 18000,
+        "total_budget": 30000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "field sampling equipment"
+          },
+          {
+            "category": "research assistant wages"
+          },
+          {
+            "category": "boat hire"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 12000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_nonprofit",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "es",
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    },
+    {
+      "org_id": "np-pokhara-water",
+      "name": "Hillside Safe Water Group",
+      "country": "NP",
+      "region": "Gandaki",
+      "applicant_type": "Nonprofit",
+      "synthetic": true,
+      "mission": "Install communal gravity-fed drinking water storage and filtration equipment and train volunteer water committees.",
+      "beneficiaries": "Low-income households without reliable safe drinking water",
+      "project": {
+        "country": "NP",
+        "region": "Gandaki",
+        "county": "Kaski",
+        "municipality": "Pokhara",
+        "locality": "Pokhara",
+        "summary": "Install communal gravity-fed drinking water storage and filtration equipment and train volunteer water committees.",
+        "activities": [
+          "safe drinking water",
+          "community infrastructure"
+        ],
+        "beneficiaries": "Low-income households without reliable safe drinking water",
+        "beneficiary_countries": [
+          "NP"
+        ],
+        "requested_amount": 20000,
+        "total_budget": 35000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "water storage tanks"
+          },
+          {
+            "category": "filtration equipment"
+          },
+          {
+            "category": "installation"
+          },
+          {
+            "category": "water safety training"
+          }
+        ],
+        "start": "2027-10-01",
+        "end": "2028-09-30",
+        "duration_months": 12,
+        "cofunding_amount": 15000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_ngo",
+        "legal_years": 6,
+        "paid_staff": 3,
+        "annual_expenses": 160000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "All facts fictional; frozen before funding research. No profile adjustments after source review.",
+        "language_capacity": [
+          "en"
+        ],
+        "documents": "Assume local registration and six years financial records available. No foreign charity equivalence, invited status, prior grant or membership assumed.",
+        "permissions": "Assume site access and project permissions; no research university partner or foreign fiscal sponsor assumed.",
+        "funding_needed_by": "2027-09-01",
+        "cofunding": "Committed local cash for remaining project budget."
+      }
+    }
+  ]
+}

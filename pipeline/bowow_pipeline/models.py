@@ -66,6 +66,8 @@ class Opportunity:
     field_provenance: dict = field(default_factory=dict)
     # 0.0-1.0. Low confidence must surface in the UI, never be averaged away.
     extraction_confidence: float = 1.0
+    # Structured rules with source_url and verbatim quote per requirement.
+    requirements: list[dict] = field(default_factory=list)
 
     @property
     def uid(self) -> str:
@@ -115,6 +117,8 @@ class Org:
     # True for hand-written test fixtures. Never let synthetic rows be
     # mistaken for a real registry record, in the database or in any output.
     synthetic: bool = False
+    project: dict = field(default_factory=dict)
+    applicant_details: dict = field(default_factory=dict)
 
     @property
     def budget_band(self) -> str:

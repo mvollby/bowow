@@ -1,0 +1,1507 @@
+{
+  "as_of": "2026-12-11",
+  "scope": "Fixed90previouslygradedpairs; diagnostic not fresh validation",
+  "pairs": [
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.5,
+      "off_topic": false,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "rating": 7.4,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "rating": 4.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle6_research:fundo-brasil-workers",
+      "grade": "poor",
+      "rating": 7.9,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.5,
+      "off_topic": false,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "rating": 7.4,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "rating": 4.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle5_research:td-fef-winter-2027",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "cycle6_research:seeds-soil-invite",
+      "grade": "blocked",
+      "rating": 4.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Application route",
+          "intake needs verification: Invitation only"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 4.5,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "uid": "pilot_research:gfcf",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Application route",
+          "intake needs verification: program_status_unverified"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "rating": 4.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "cycle5_research:td-fef-winter-2027",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "uid": "pilot_research:gfcf",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Application route",
+          "intake needs verification: program_status_unverified"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle5_research:kusanone-colombia",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Deadline",
+          "no deadline published"
+        ],
+        [
+          "Requested amount",
+          "award and project currencies need verification or conversion"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "good",
+      "rating": 7.7,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "rating": 4.4,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "good",
+      "rating": 4.7,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle5_research:kusanone-colombia",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Deadline",
+          "no deadline published"
+        ],
+        [
+          "Requested amount",
+          "award and project currencies need verification or conversion"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "rating": 4.1,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Application route",
+          "intake needs verification: Invitation only"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "uid": "cycle6_research:seeds-soil-invite",
+      "grade": "blocked",
+      "rating": 4.1,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Application route",
+          "intake needs verification: Invitation only"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle6_research:macif-territorial",
+      "grade": "conditional",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.7,
+      "off_topic": false,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "rating": 7.6,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "rating": 4.5,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle6_research:awards-all-england",
+      "grade": "conditional",
+      "rating": 4.8,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "applicant_details.unrelated_board_members",
+          "applicant_details.unrelated_board_members is not provided"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle6_research:garfield-regular",
+      "grade": "good",
+      "rating": 8.1,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.4,
+      "off_topic": false,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "conditional",
+      "rating": 4.2,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "rating": 7.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "rating": 4.5,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle6_research:azim-premji-regular",
+      "grade": "good",
+      "rating": 7.8,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "rating": 4.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Application route",
+          "intake needs verification: Invitation only"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle6_research:japan-kenya-ggp",
+      "grade": "conditional",
+      "rating": 4.2,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "applicant_details.external_audit_budgeted",
+          "applicant_details.external_audit_budgeted is not provided"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "cycle6_research:netfund-no-open",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [
+        [
+          "project.end",
+          "project.end before 2028-05-31; evidence: Meets clear deliverables within our budget year (June 1, 2027 \u2013 May 31, 2028). (https://www.theportlandgardenclub.org/community/grants/)"
+        ]
+      ],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Application route",
+          "intake needs verification: recurring_window"
+        ],
+        [
+          "Deadline",
+          "recurring window does not verify a year-specific deadline"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle5_research:ned-democracy-2027",
+      "grade": "good",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle6_research:japan-kenya-ggp",
+      "grade": "poor",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "applicant_details.external_audit_budgeted",
+          "applicant_details.external_audit_budgeted is not provided"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "cycle6_research:netfund-no-open",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "rating": 1.0,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ],
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "cycle5_research:kroger-community",
+      "grade": "good",
+      "rating": 4.7,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "rating": 4.7,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Geography",
+          "the funder does not state a region"
+        ]
+      ],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:325599",
+      "grade": "blocked",
+      "rating": 5.8,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ],
+        [
+          "Deadline",
+          "no deadline published"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:358864",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:358960",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:359945",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:361169",
+      "grade": "poor",
+      "rating": 5.3,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "uid": "grants_gov:364205",
+      "grade": "poor",
+      "rating": 5.8,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "cycle6_research:tfcu-gives-monthly",
+      "grade": "conditional",
+      "rating": 7.5,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:350561",
+      "grade": "poor",
+      "rating": 4.8,
+      "off_topic": false,
+      "failed": [],
+      "unknown": [
+        [
+          "Applicant type",
+          "eligibility not resolved to a category"
+        ]
+      ],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:358855",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:358864",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:358935",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:358959",
+      "grade": "blocked",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:358960",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:359945",
+      "grade": "poor",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unknown"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "uid": "grants_gov:360551",
+      "grade": "blocked",
+      "rating": 1.2,
+      "off_topic": true,
+      "failed": [],
+      "unknown": [],
+      "purpose_status": "unstated"
+    }
+  ]
+}

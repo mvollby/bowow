@@ -1,0 +1,235 @@
+{
+  "as_of_date": "2026-12-11",
+  "researcher": "freshcasecreation and primary discovery agent; no modelrankingsseen",
+  "notes": [
+    "Profilesfrozenbeforefirstsearch. Twelveprojectsunchanged. Discoverycoverageuneven; closedandinvitationcontrolsretained. Nooutcomesgradedbyfinder.",
+    "English,Spanish,French,Portuguesesearches; originalsourcequotespreservedshort; summariesEnglish.",
+    "Source-indextext oftenavailablewhen directpagefails. Needcurrentprimaryreviewindependentgrader.",
+    "Noexhaustivesearchclaim; twoindependentgoodfundersnotguaranteedforanycase."
+  ],
+  "sources": [
+    {
+      "uid": "cycle6_research:awards-all-england",
+      "source_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england",
+      "candidate_case_ids": [
+        "gb-leeds-digital"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Projects in England bringing people together, improving communities and helping people reach their potential. New or existing activity; 300–20000 GBP for up to two years. Current official page explicitly open; decision in16weeks. Constituted community organizations and registered charities eligible; project costs and community participation must be explained.",
+      "unresolved": [
+        "England projectregion not entireUK. Governance, bank signatories, costbreakdown checked in application; no realdocuments submitted."
+      ],
+      "quoted_evidence": "Programme status: Open to applications"
+    },
+    {
+      "uid": "cycle6_research:ned-democracy",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "candidate_case_ids": [
+        "co-barranquilla-media",
+        "ke-mombasa-legal"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Funds local independent nongovernmental organizations, civic associations and independent media for nonpartisan democracy projects: human rights and rule of law, independent media, accountability and transparency, civic education, freedom of association and democratic institutions. Individuals, government and state supported institutions excluded. Projects in the US and established democracies excluded. No fixed award range stated. Submit budget. Next deadline January 27 2027, Board May 7 2027.",
+      "unresolved": [
+        "Country-specific priorities and democraticcommitment assessed by competitive board. Page laterdeadlineconflicts outside nextdeadline irrelevant."
+      ],
+      "quoted_evidence": "Support freedom of information and independent media"
+    },
+    {
+      "uid": "cycle6_research:macif-territorial",
+      "source_url": "https://www.fondation-macif.org/page/obtenir-un-soutien-financier-de-la-fondation-macif",
+      "candidate_case_ids": [
+        "fr-lille-cycles"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Metropolitan France general interest associations, foundations and local authorities proposing social innovation responding to a verified societal need in mobility, housing, health or solidarity finance. Just ecological transition priority 2024–2028. Excludes commercial structures, projects outside mainland France, emergency or humanitarian projects, research only, events and individuals. Public applications reviewed by territorial staff then quarterly commission. No published award cap. Simple established repair workshops may need stronger evidence of social innovation.",
+      "unresolved": [
+        "Source no response-timeguarantee; socialinnovation requirement mayleave simple repairworkshopconditional."
+      ],
+      "quoted_evidence": "Des projets en dehors de la métropole Française"
+    },
+    {
+      "uid": "cycle6_research:azim-premji-regular",
+      "source_url": "https://azimpremjifoundation.org/apply-for-a-grant/",
+      "candidate_case_ids": [
+        "in-pune-menstrual"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "India not for profit organizations serving vulnerable communities. Themes include gender justice, adolescent girls, health promotion and community health education, children, disability, livelihoods, water, welfare and access to justice. Regular grant registration shares brief and contact details, portal credentials within seven working days, portal manages grant application. Generally multi year grants from one to ten years, mostly three to four. Award descriptions are examples rather than hard minimum or maximum. India registration and tax documents need verification. Not the social startup programme.",
+      "unresolved": [
+        "Localtax/entityregistrations PAN12AB80G mayneedverification beyondgenericnonprofit. RequestUSD vsINR not converted. One-yearproject vsnormallymultiyear is not definiteexclusion."
+      ],
+      "quoted_evidence": "manage your grant application"
+    },
+    {
+      "uid": "cycle6_research:japan-kenya-ggp",
+      "source_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp.html",
+      "candidate_case_ids": [
+        "ke-eldoret-water"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Registered Kenyan local NGOs, international NGOs, PBOs, local government and education or medical institutions. Community infrastructure and major equipment for education, health, water and sanitation, agriculture and fishery. Estimated budget approximately KES15million per project, not coded hard cap. Current annual application window August1 to January31. Consumables, operating expenses, ordinary vehicles, personal computers and borehole drilling excluded. Rainwater tank installation may fit but maintenance and training expense allocation must be confirmed. Registration, recent bank statement, sustainable ownership and audit budget required.",
+      "unresolved": [
+        "VerifyexactofficialURLredirect viaODApage. USDrequestcurrency vsKES guidance,trainingcostallocation,contracttiming/auditnotfrozen."
+      ],
+      "quoted_evidence": "Application period: 1 August to 31 January."
+    },
+    {
+      "uid": "cycle6_research:winnipeg-community",
+      "source_url": "https://www.wpgfdn.org/granting/community-grants/",
+      "candidate_case_ids": [
+        "ca-winnipeg-warmth"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "closed",
+      "source_facts": "Registered Canadian charities and qualified donees. Projects must primarily benefit Winnipeg people. Program operations, equipment, capital, planning and reports supported for a defined project period. Maximum CAD100000. Generally one community grant per calendar year with collaboration exceptions. Fall2026 applications October2–30 have closed; March decision. No future2027 intake invented.",
+      "unresolved": [
+        "Do notinvent2027dates. Winnipegcitylimitrulemustbecoded separately."
+      ],
+      "quoted_evidence": "October 2 to October 30"
+    },
+    {
+      "uid": "cycle6_research:leeds-digital-closed",
+      "source_url": "https://www.leedscf.org.uk/wp-content/uploads/2026/06/Leeds-Digital-Inclusion-Fund-2026-Guidance-and-Criteria.pdf",
+      "candidate_case_ids": [
+        "gb-leeds-digital"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "closed",
+      "source_facts": "Digital inclusion interventions in City of Leeds, up to GBP5000 for test and learn or GBP10000 for expanding existing activity. Up to one year. Advice from 100Percent Digital Leeds requested. September1 2026 deadline passed; December decisions. A new GBP9000 activity does not fit the published smaller test and learn track.",
+      "unresolved": [
+        "Newactivity9000request exceeds testandlearntrack; no2027callinferred."
+      ],
+      "quoted_evidence": "Deadline: 01/09/2026 at 12 noon"
+    },
+    {
+      "uid": "cycle6_research:saskatoon-lotteries",
+      "source_url": "https://www.saskatoon.ca/grants/saskatchewan-lotteries-community-grant",
+      "candidate_case_ids": [
+        "ca-saskatoon-access"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Nonprofits delivering increased participation in sport, culture or recreation for Saskatoon residents. Disability, low income and newcomer priorities. Current application October1 2026 to January15 2027. Grant CAD500–10000, artists and instructor fees, project equipment and supplies, rental eligible. Liability insurance and safety plans required. 2027 PDF nevertheless states expenses April1 2026–March31 2027, a source date conflict needing confirmation. CAD15000 requested exceeds cap.",
+      "unresolved": [
+        "City-specific. Request15000exceeds10000cap. SourcePDFprojectperiodconflicts2027intake."
+      ],
+      "quoted_evidence": "Deadline: January 15, 2027"
+    },
+    {
+      "uid": "cycle6_research:namm-music-watch",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "candidate_case_ids": [
+        "us-albuquerque-music"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "not-yet-open",
+      "source_facts": "Charities with 501c3 or approved international equivalence, sustained hands on music learning or music career mobility for underserved communities. Two years financial audit or review and dependency test required. No NAMM membership required. Current calendar opens February, deadline April1, awards October1. Not currently open in December. Award after August funding needed. Older2026 award range not assumed current.",
+      "unresolved": [
+        "No fabricationofpermanentprogramcommitmentbeyondone-yearproject; auditlevelnotfrozen. Octoberawardafterneededdate."
+      ],
+      "quoted_evidence": "Feb Applications Open"
+    },
+    {
+      "uid": "cycle6_research:nm-music-closed",
+      "source_url": "https://newmexicomusic.org/grants/",
+      "candidate_case_ids": [
+        "us-albuquerque-music"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "closed",
+      "source_facts": "New Mexico music engagement, education, appreciation and performance, underserved communities priority. Fixed USD2500 award, not USD10000. Current2026/7 cycle closed. Anticipated May2027 reopening is a watchlist lead, not an open call. Current performance ends June15 2027 before project; anticipated next period ends June15 2028 before frozen August project end.",
+      "unresolved": [
+        "Notfullrequest; futurecallnotconfirmed."
+      ],
+      "quoted_evidence": "2026/7 Music in the Community Grant program is currently closed."
+    },
+    {
+      "uid": "cycle6_research:global-women-invite",
+      "source_url": "https://www.globalfundforwomen.org/faqs/",
+      "candidate_case_ids": [
+        "in-pune-menstrual",
+        "co-manizales-soil"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "invitation-only",
+      "source_facts": "Grassroots feminist movement flexible funding. Current FAQ explicitly rejects unsolicited funding applications. Trusted relationships and movement research identify partners. Former application and profile instructions are obsolete. Does not provide an open grant route for unsolicited menstrual health or women farmers applications.",
+      "unresolved": [],
+      "quoted_evidence": "We don’t accept unsolicited funding applications."
+    },
+    {
+      "uid": "cycle6_research:seeds-soil-invite",
+      "source_url": "https://seedssoilculture.org/partners/",
+      "candidate_case_ids": [
+        "co-manizales-soil"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "invitation-only",
+      "source_facts": "Agroecology and food sovereignty partners. Grant recommendations by invitation only. Unsolicited proposals are not eligible. Existing partner list demonstrates past grants but does not provide an open application route.",
+      "unresolved": [],
+      "quoted_evidence": "Unsolicited proposals for funding are not eligible for funding."
+    },
+    {
+      "uid": "cycle6_research:netfund-no-open",
+      "source_url": "https://netfund.go.ke/grants",
+      "candidate_case_ids": [
+        "ke-eldoret-water"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "closed",
+      "source_facts": "Kenya environmental management grants to NGOs, CBOs, counties, private sector and research institutions. Official page currently says no grants available. Generic application instructions do not mean an active water project call.",
+      "unresolved": [],
+      "quoted_evidence": "No grants available at this time."
+    },
+    {
+      "uid": "cycle6_research:fundo-brasil-workers",
+      "source_url": "https://www.fundobrasil.org.br/nosso-trabalho/apoio-a-sociedade-civil/editais-gerais-e-especificos/editais-especificos/",
+      "candidate_case_ids": [
+        "br-recife-reading"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "Brazil open call supporting informal workers organizing for rights. Deadline February5 2027. General child literacy and a community library do not establish workers rights purpose. Negative purpose control. Full call PDF not reviewed, award amount not inferred.",
+      "unresolved": [
+        "FullspecificPDFnotyetreviewed; noamount/eligibilityinferredfromtitle."
+      ],
+      "quoted_evidence": "até 05 de fevereiro de 2027"
+    },
+    {
+      "uid": "cycle6_research:garfield-regular",
+      "source_url": "https://garfieldweston.org/for-grant-applicants/how-to-apply/",
+      "candidate_case_ids": [
+        "gb-leeds-digital"
+      ],
+      "source_access": "primary source opened or search-index text returned",
+      "observed_status": "open",
+      "source_facts": "UK registered charities, CIOs and certain exempt entities; education, welfare, community, youth, arts, health and environment. Regular grants under GBP100000 open year round, decision four to six months. Project contributions typically ten to twenty percent of cost, around half fundraising recommended before applying. These are preferences, not hard exclusions. Leeds request is sixty percent of cost, forty percent secured: unusually high request fraction.",
+      "unresolved": [
+        "Contribution60percentfaraboveusual10–20percentand40percentcofundingbelowrecommended50percent. Do notlabelmandatoryblockedforpreference."
+      ],
+      "quoted_evidence": "there are no deadlines for submission."
+    },
+    {
+      "uid": "cycle5_research:scotiarise",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "candidate_case_ids": [
+        "ca-winnipeg-warmth",
+        "br-recife-reading",
+        "co-manizales-soil"
+      ],
+      "source_access": "official pages opened",
+      "observed_status": "open",
+      "source_facts": "Refreshed 2026 framework has four pillars: education equipping disadvantaged youth; inclusive employment and entrepreneurship; community needs and cohesion strengthening resources for basic needs and participation; resilient economy through social environmental and technological initiatives. Registered charities or nonprofits where Scotiabank does business, sustained record and measurable impact. Individuals, political advocacy or lobby groups, private or corporate foundations and fee based schools excluded. Project budget, outcomes, metrics, recognition plan, governance and financial statements required. Applications reviewed throughout year; allow at least90days. No award amount published.",
+      "unresolved": [
+        "Current country footprint must be independently confirmed, especially Brazil. Do not assume any country with past grants remains eligible.",
+        "No fixed award amount. Source record replaces prior canonical programme rather than adding duplicate."
+      ],
+      "quoted_evidence": "Applications are reviewed throughout the year"
+    }
+  ]
+}

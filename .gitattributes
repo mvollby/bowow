@@ -1,0 +1,7 @@
+# Frozen evaluation hashes and cross-platform replays require stable LF bytes.
+*.json text eol=lf
+*.jsonl text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.html text eol=lf

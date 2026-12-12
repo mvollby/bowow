@@ -1,0 +1,25 @@
+{
+  "scope": "topics.py and tests/test_topics.py only; no profiles or grades changed",
+  "development_observation": "Winnipeg clothing/household outputs and Leeds digital-skills activity use narrower language than broad basic-needs and education remits. No reserved profiles or grades inspected.",
+  "changes": [
+    "Explicit education, digital inclusion, basic needs, social participation concepts with whole-phrase matching.",
+    "Directional child-to-parent links: learning support/language education/digital inclusion to education; digital inclusion to social participation; food security to basic needs.",
+    "Half-credit for a hierarchical link inside existing weighted concept formula. No score floor or new scoring ceiling.",
+    "No reverse inference and no employment outcome inferred from digital training. Research remits do not gain hierarchical compatibility without research activity. Existing title guards and source-backed purpose unknown status remain authoritative."
+  ],
+  "limitations": [
+    "Whole-phrase concepts are conservative lexical evidence, not verified eligibility.",
+    "Missing structured purpose outcomes still remain unknown; concept compatibility does not upgrade them.",
+    "No claimed improvement until independent fresh evaluation; broad education concept can change denominator as well as overlap."
+  ],
+  "validation": {
+    "command": "python3 -m pytest tests/test_topics.py tests/test_purpose_rules.py -q",
+    "passed": 34
+  },
+  "negative_regression_audit": {
+    "scope": "Cycle6 development cases only from calibration-before/after. No fresh cycle7 or reserved cases inspected.",
+    "observed": "No development POOR rating increases. Two BLOCKED Leeds pairs promoted: Portland garden and democracy fund. Legal blocks preserved; broad education wording does not establish specialist project fit.",
+    "amendment": "When funder text states research and project text does not, suppress new shared education concept credit as well as hierarchy links. No funder or case identifiers in matching logic.",
+    "remaining_tradeoff": "Broad education compatibility can still raise a legally blocked non-research funder. Eligibility gates remain authoritative. Do not interpret topical compatibility as confirmed specialist purpose."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "as_of_date": "2026-12-12",
+  "method": "Six projects frozen before research. No ranks, grades or proposed topic refinements read. Bounded primary discovery, not exhaustive. 1\u20132 source candidates each; current blocked and watchlist leads explicitly retained. No profile edits or eligibility inventions.",
+  "sources": [
+    {
+      "uid": "cycle7_research:wendt-quarterly",
+      "candidate_case_ids": [
+        "us-buffalo-literacy"
+      ],
+      "primary_source_urls": [
+        "https://www.themlwendtfoundation.org/"
+      ],
+      "verified_primary_facts": "Western New York 501c3 charitable, educational, religious and scientific organizations may apply. No single cause focus. Online full proposal, detailed budget, IRS determination, board list, three years audited statements if available or explanation. Does not accept letters of intent. Trustees quarterly initial review then possible interview and next meeting final decision. January1 2027 nominaldeadline requires submission close ofbusiness dayprior, so coded December31 2026. No stated amount cap. Prior award recipients must wait three years.",
+      "short_evidence": "Any 501(c)3 organization in the Western New York region may apply.",
+      "unresolved": [
+        "WNY regional scope is narrower than US. Buffalo lies within it; no universalNYcoverage inferred.",
+        "Audit availability versus ordinary accounts not independentlyverified; normal detailed proposal process remains."
+      ],
+      "observed_status": "open"
+    },
+    {
+      "uid": "cycle7_research:dollar-general-adult-watch",
+      "candidate_case_ids": [
+        "us-buffalo-literacy"
+      ],
+      "primary_source_urls": [
+        "https://www.dgliteracy.org/grant-programs/"
+      ],
+      "verified_primary_facts": "Direct adult education instruction, GED or high school equivalence and English language acquisition. Current page says next application cycle opens January2027; December not open. Geographic store proximity and award cap require next current guidelines, not assumed from old cycles.",
+      "short_evidence": "The next cycle for Adult Literacy grant applications will be open in January 2027.",
+      "unresolved": [
+        "No exactJanopeningdate orcapverified. Do nottreatwatchleadcurrentlyactionable."
+      ],
+      "observed_status": "not-yet-open"
+    },
+    {
+      "uid": "cycle7_research:parkinsons-project-2027",
+      "candidate_case_ids": [
+        "gb-sheffield-neuro"
+      ],
+      "primary_source_urls": [
+        "https://www.parkinsons.org.uk/research/funding-grants/project-grants"
+      ],
+      "verified_primary_facts": "Parkinson disease research into causes, drugs, biomarkers and cohort or pilot trials, up to36months. Usually GBP400000 upper funding level, not treated as mandatory cap. Current preproposal deadline January7 2027 at16:00, full applications by invitation April8. Applicants must be at a UK university, research institute, NHS Trust or statutory social care organization. GBA1 projects excluded in this round. A charity doing research does not automatically meet research institute requirements.",
+      "short_evidence": "Must be based at a UK university or research institute, NHS Trust, or statutory social care organisation.",
+      "unresolved": [
+        "Frozen trustconductscellresearch but institutionalresearchstatus, PIcredentials andfacilitycapacitynotestablished.",
+        "GBP45000underusualgrantlevelnotmandatoryexclusion."
+      ],
+      "observed_status": "open"
+    },
+    {
+      "uid": "cycle7_research:cure-parkinsons-quarterly",
+      "candidate_case_ids": [
+        "gb-sheffield-neuro"
+      ],
+      "primary_source_urls": [
+        "https://cureparkinsons.org.uk/research/for-researchers/apply-for-funding/quarterly-research-grant/"
+      ],
+      "verified_primary_facts": "Research toward slowing, stopping or reversing Parkinson disease. Industry and academia alone or in collaboration. Current Stage1 deadline January18 2027; invited full proposal follows committee and peer review. Successful process approximately six months. Basic glial mechanisms need demonstrated disease modifying or therapeutic relevance; shared disease words alone do not establish remit.",
+      "short_evidence": "Applications out of remit, are triaged and deemed ineligible for funding.",
+      "unresolved": [
+        "Fullawardrangeandinstitutioneligibilitynotverifiedfromreturnedprimarypage. Mechanisticbasicresearchnotautomaticallydisease-modifyingstrategy."
+      ],
+      "observed_status": "open"
+    },
+    {
+      "uid": "cycle7_research:hamilton-open-closed",
+      "candidate_case_ids": [
+        "ca-hamilton-food"
+      ],
+      "primary_source_urls": [
+        "https://www.hamiltoncommunityfoundation.ca/grants/"
+      ],
+      "verified_primary_facts": "Registered Canadian charities or qualified donees delivering education, health and human services, recreation, environment or arts programs benefiting Hamilton residents. Nonlocal applicants require Hamilton partner. StreamB CAD15001\u201335000. Fall deadline October15 2026 has passed despite stale portal open wording. Future twice yearly schedule does not establish a current application route.",
+      "short_evidence": "Application deadline: Thursday, October 15, 2026 5:00 p.m.",
+      "unresolved": [
+        "Portalopenwordingstaleversusdeadline. Nosilentfuturecycleinference."
+      ],
+      "observed_status": "closed"
+    },
+    {
+      "uid": "cycle7_research:sprott-paused",
+      "candidate_case_ids": [
+        "ca-hamilton-food"
+      ],
+      "primary_source_urls": [
+        "https://www.sprottfoundation.com/"
+      ],
+      "verified_primary_facts": "Current official homepage says not accepting new grant applications. Recent awards to food poverty charities do not establish an accessible application route.",
+      "short_evidence": "We regret to inform you that we are not accepting new grant applications at this time.",
+      "unresolved": [],
+      "observed_status": "closed"
+    },
+    {
+      "uid": "cycle7_research:act-africa-2027",
+      "candidate_case_ids": [
+        "gh-tamale-soil"
+      ],
+      "primary_source_urls": [
+        "https://www.actrustfoundation.org/public/index.php/grant_application"
+      ],
+      "verified_primary_facts": "African registered NGOs, nonprofits, CBOs and eligible social enterprises. Scale-up grants for proven interventions in health, environment, entrepreneurship and leadership. Environment includes waste management, recycling, safe water, environmental stewardship and community climate action. Entrepreneurship includes vocational skills and women or youth enterprise. Requires24months registration and operation, functioning board, at least3paid staff, direct implementation and delivery in Africa. Evidence of effectiveness and measurable results required. No matching funds required. English portal application; deadline December18 2026 23:59WAT. Duration6\u201312months. Award amount unstated.",
+      "short_evidence": "Minimum of three (3) paid full- or part-time staff",
+      "unresolved": [
+        "Africancontinentalgeographyhardconstraint, notworldwide.",
+        "Sixyearorganizationdoesnotproveinterventionhaseffectivenessresults.",
+        "Projecttimingnotexpressly2027calendaronlysoSep2028endnotautomaticblock; confirmationneeded."
+      ],
+      "observed_status": "open"
+    },
+    {
+      "uid": "cycle7_research:mcaf-small",
+      "candidate_case_ids": [
+        "cl-valdivia-marine"
+      ],
+      "primary_source_urls": [
+        "https://www.neaq.org/conservation-and-research/marine-conservation-action-fund/"
+      ],
+      "verified_primary_facts": "Community based ocean conservation led by local conservation leaders in low and middle income countries. Public funding inquiry with project paragraph, lead bio, approximate budget and timeline; full proposal invited after inquiry review. Rolling review. Project lead must be a national of the country of work. USD1000\u201312000. Evidence based conservation solutions and stakeholder collaboration. Chile income eligibility not established. USD18000 request exceeds cap.",
+      "short_evidence": "Proposals are reviewed on a rolling basis",
+      "unresolved": [
+        "USD18000requestedexceeds12000.",
+        "Chileincomeclassificationandprojectleadnationalitynotverified."
+      ],
+      "observed_status": "open"
+    },
+    {
+      "uid": "cycle7_research:japan-nepal-ggp",
+      "candidate_case_ids": [
+        "np-pokhara-water"
+      ],
+      "primary_source_urls": [
+        "https://www.np.emb-japan.go.jp/itpr_ja/11_000001_00711.html"
+      ],
+      "verified_primary_facts": "Nepal local or international NGOs, hospitals and schools registered under SWC/DAO with minimum2years related experience and no debts. Priorities primary health, education, poverty, social welfare, environment and peace. One year only, up toJPY10million. Salaries, running/admin, maintenance, consumables and individual household costs excluded. Soft components have strict guidelines. Needs supplier quotations, audited English financial statements, engineer and land documentation where relevant, municipal permission and maintenance commitment. Official page requires first email inquiry; current window and availability unspecified.",
+      "short_evidence": "If you are interested in applying for GGP, please first contact us by email.",
+      "unresolved": [
+        "Noemailactuallysent. Unknowncurrentfundavailabilityandsoftcomponenttrainingeligibility.",
+        "SWC/DAOregistrationanddebtfreestatusnotprovenbygenericregisteredNGO.",
+        "USDrequestcurrencycomparisonrequirescurrentFXnotimplemented."
+      ],
+      "observed_status": "inquiry-required"
+    }
+  ]
+}

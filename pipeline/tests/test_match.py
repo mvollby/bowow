@@ -50,6 +50,30 @@ def test_international_region_is_open_to_anyone():
     assert "Geography" in result.passed
 
 
+@pytest.mark.parametrize("country,region", [
+    ("CO", "Colombia"), ("co", "Colombia"), ("Colombia", "CO"),
+    ("CA", "Canada"), ("US", "United States"),
+    ("CO", "International"), ("CO", "Global"),
+    ("CO", "Worldwide"), ("CO", "All countries"),
+    ("KE", "International"),
+])
+def test_explicit_country_and_global_geography(country, region):
+    result = score_match(_org(country=country), _opp(regions=[region]))
+    assert "Geography" in result.passed
+    assert not any(name == "Geography" for name, _ in result.failed)
+
+
+@pytest.mark.parametrize("region", ["Canada", "United States", "Latin America", "International partners required"])
+def test_colombia_does_not_gain_unstated_regional_eligibility(region):
+    result = score_match(_org(country="CO"), _opp(regions=[region]))
+    assert any(name == "Geography" for name, _ in result.failed)
+
+
+def test_colombia_empty_geography_stays_unknown():
+    result = score_match(_org(country="CO"), _opp(regions=[]))
+    assert any(name == "Geography" for name, _ in result.unknown)
+
+
 def test_applicant_type_gate_blocks_wrong_type():
     result = score_match(_org(applicant_type="School"),
                          _opp(applicant_types=["Nonprofit"]))
@@ -180,3 +204,45 @@ def test_a_short_but_real_mission_is_accepted():
     assert mission_problem("We help adults learn to read.") == ""
     assert mission_problem(
         "Bursaries for rural students entering trades training.") == ""
+
+
+@pytest.mark.parametrize("route", ["closed", "temporarily_closed", "paused", "archived", "closed_invitation_only"])
+def test_closed_intake_blocks_even_with_future_deadline(route):
+    result = score_match(_org(), _opp(route=route))
+    assert any(name == "Application route" for name, _ in result.failed)
+    assert not result.eligible
+
+
+@pytest.mark.parametrize("route", ["Invitation only", "invitation_only", "country_call_required", "program_status_unverified", "main_round_closed_exceptional_off_cycle_possible", "intake_route_unverified", "Program (no posted call)"])
+def test_restricted_or_unverified_intake_is_unknown(route):
+    result = score_match(_org(), _opp(route=route))
+    assert any(name == "Application route" for name, _ in result.unknown)
+    assert "Application route" not in result.passed
+
+
+def test_recurring_window_does_not_verify_inferred_future_deadline():
+    result = score_match(_org(), _opp(route="recurring_window"))
+    assert any(name == "Deadline" for name, _ in result.unknown)
+    assert "Deadline" not in result.passed
+
+
+def test_rolling_route_passes_intake_without_inventing_deadline():
+    opp = _opp(route="rolling", deadline=None)
+    result = score_match(_org(), opp)
+    assert "Application route" in result.passed
+    assert opp.deadline is None
+    assert any(name == "Deadline" for name, _ in result.unknown)
+
+
+def test_historical_recipient_type_does_not_exclude_new_applicant():
+    result = score_match(_org(applicant_type="Nonprofit"),
+                         _opp(source="canada_programs", applicant_types=["Higher education"]))
+    assert not any(name == "Applicant type" for name, _ in result.failed)
+    assert any(name == "Applicant type" for name, _ in result.unknown)
+
+
+def test_historical_recipient_type_does_not_confirm_eligibility():
+    result = score_match(_org(), _opp(applicant_types=["Nonprofit"],
+                         field_provenance={"applicant_types": {"method": "canada_programs:aggregate"}}))
+    assert "Applicant type" not in result.passed
+    assert any(name == "Applicant type" for name, _ in result.unknown)

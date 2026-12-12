@@ -1,0 +1,37 @@
+{
+  "as_of": "freeze per research protocol before scoring",
+  "reviewer": "independent agent; code, numeric scores, arms and ranks withheld",
+  "axes": {
+    "purpose_fit": {
+      "strong": "Frozen project delivers a source-supported funded intervention/outcome for the intended people and scale, or explicit broad-purpose funding genuinely encompasses it.",
+      "plausible": "Shared funded domain but a necessary intervention, outcome, scale or innovation link is not established.",
+      "mismatch": "Frozen project contradicts or does not deliver the specified purpose; shared words or beneficiary category do not repair this.",
+      "unverifiable": "Purpose evidence unavailable or too ambiguous to assess."
+    },
+    "eligibility": {
+      "passed": "Published mandatory facts supported by frozen profile assumptions and current source evidence; ordinary selection uncertainty is not a missing eligibility fact.",
+      "conditional": "No definite exclusion, but an essential published condition or accessible route remains unestablished.",
+      "blocked": "At least one definite mandatory exclusion, closed intake, unavailable invitation, incompatible full request or funding timetable prevents current application.",
+      "unverifiable": "Basic eligibility/intake lacks usable primary evidence."
+    }
+  },
+  "overall_labels": {
+    "good": "Strong purpose fit plus passed mandatory eligibility and currently accessible route; original full request/costs/timing compatible. Not award probability.",
+    "conditional": "Plausible or strong purpose fit with unresolved essential facts or a materially incomplete purpose case.",
+    "poor": "Purpose mismatch despite no definite legal exclusion.",
+    "blocked": "Definite mandatory exclusion or route/timing blocker; retain a separate purpose rating.",
+    "unverifiable": "Evidence cannot support basic assessment."
+  },
+  "rules": [
+    "Do not change profiles, reduce requests or invent subprojects after source discovery.",
+    "Keep applicant country, project country, service area and historical local operation distinct.",
+    "Apply preferences as competitiveness cautions, not automatic legal failures; disclose exceptional request fractions.",
+    "Assess current calls separately from future watchlist and prior recipients.",
+    "Do not infer foreign tax equivalence, permission, bank host or invite from legal nonprofit status.",
+    "Score calibration is assessed separately after blind labels freeze: numeric scores must not be described as funding probabilities.",
+    "Compute precision with fixed top-five slots and case coverage, including empty slots; also report conditional leads separately.",
+    "Separate corpus expansion from ranking changes. Report performance on unchanged source/profile/date arms.",
+    "A source finder seeing case descriptions prevents claiming external independent discovery validation; score/rank blindness alone is limited.",
+    "Independent grader should record primary checked versus saved snippet versus inaccessible evidence."
+  ]
+}

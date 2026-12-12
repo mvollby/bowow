@@ -1,0 +1,30 @@
+{
+  "reviewer": "independent grading agent",
+  "labels_frozen_before_scores_seen": true,
+  "verified": [
+    "Cycle6fixed60slots7/10/10/10GOOD and7/8/8/8casecoverage,0/2/2/2twogoodcases",
+    "Cycle7fixed30slots1/1/2GOOD;Hamiltonrank4to1;Wendtrank3in enrichedarm",
+    "Cycle7reserved0of15slotsGOODinall3arms",
+    "Diagnostic90pairsgoodofftopic5to1;poorofftopic23to20;means3.47to5.18and1.90to2.46",
+    "ChileCFHcountryincomeexclusioncorrectedBLOCKEDbeforepublication",
+    "Frontendpostswebsite/program_summarytextonly;selectedfilecontentsnotuploaded;localAPIpersistsprofilesinSQLite;staticfallbackusesolderranking"
+  ],
+  "corrections_requested": [
+    {
+      "file": "docs/evaluation-notes.md",
+      "issue": "37displayed+4extraincorrectforcurrentfinalarms",
+      "replacement": "36unique final-armdisplayedpairs+4additionaldiscoveryleads+1intermediate-rankingpair=41gradedunion"
+    },
+    {
+      "file": "pipeline/README.md",
+      "issue": "Legacyexportfrontendnotpointedcontradictscurrentfallback",
+      "replacement": "MarkhistoricalanddescribeactiveJSONstaticfallback."
+    },
+    {
+      "file": "pipeline/README.md",
+      "issue": "Legacy13seedpaircurrentstatecanbeconfusedwithnewindependentfixtures",
+      "replacement": "Markasoriginalpipelineevaluation;linkcycles6/7release notes."
+    }
+  ],
+  "assessment": "Mainreleaseclaimsappropriatelylimitcode-vs-sourceattribution,acknowledgelowoverallquality,sourceblindnesslimitations,negativefalsepositivesandnoproductiondeployment."
+}

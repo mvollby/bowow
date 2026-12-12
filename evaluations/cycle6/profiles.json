@@ -1,0 +1,860 @@
+{
+  "created_at": "2026-12-12T04:26:59.266471+00:00",
+  "as_of_date": "2026-12-11",
+  "freeze_before_search": true,
+  "method": "Twelve fictional projects frozen before funder source research. Six development and six reserved. Researcher knows all profiles; reserved protects code tuning only.",
+  "profiles": [
+    {
+      "org_id": "us-tucson-literacy",
+      "name": "Desert Pages Collective",
+      "country": "US",
+      "region": "AZ",
+      "applicant_type": "Nonprofit",
+      "mission": "Adult English literacy and practical reading lessons for migrant parents.",
+      "beneficiaries": "Migrant adults",
+      "synthetic": true,
+      "project": {
+        "country": "US",
+        "region": "AZ",
+        "county": "Pima",
+        "municipality": "Tucson",
+        "locality": "Tucson",
+        "summary": "Adult English literacy and practical reading lessons for migrant parents.",
+        "activities": [
+          "adult literacy",
+          "English language education"
+        ],
+        "beneficiaries": "Migrant adults",
+        "beneficiary_countries": [
+          "US"
+        ],
+        "requested_amount": 8000,
+        "total_budget": 20000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "teaching fees"
+          },
+          {
+            "category": "books"
+          },
+          {
+            "category": "room hire"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 12000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "501c3",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false,
+        "public_charity_status": "509a1"
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "es"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "name": "Prairie Welcome Neighbours",
+      "country": "CA",
+      "region": "MB",
+      "applicant_type": "Nonprofit",
+      "mission": "Provide winter clothing, household essentials and settlement navigation for newly arrived refugee families.",
+      "beneficiaries": "Refugee families",
+      "synthetic": true,
+      "project": {
+        "country": "CA",
+        "region": "MB",
+        "county": "Winnipeg",
+        "municipality": "Winnipeg",
+        "locality": "Winnipeg",
+        "summary": "Provide winter clothing, household essentials and settlement navigation for newly arrived refugee families.",
+        "activities": [
+          "refugee settlement",
+          "poverty relief"
+        ],
+        "beneficiaries": "Refugee families",
+        "beneficiary_countries": [
+          "CA"
+        ],
+        "requested_amount": 12000,
+        "total_budget": 30000,
+        "currency": "CAD",
+        "costs": [
+          {
+            "category": "winter clothing"
+          },
+          {
+            "category": "household supplies"
+          },
+          {
+            "category": "part-time navigator"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 18000,
+        "cofunding_currency": "CAD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_charity",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "CAD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "fr"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "name": "Voces del Barrio Caribe",
+      "country": "CO",
+      "region": "Atlantico",
+      "applicant_type": "Nonprofit",
+      "mission": "Train young community reporters to investigate local public spending and publish nonpartisan civic accountability reporting.",
+      "beneficiaries": "Young adults and neighborhood residents",
+      "synthetic": true,
+      "project": {
+        "country": "CO",
+        "region": "Atlantico",
+        "county": "Barranquilla",
+        "municipality": "Barranquilla",
+        "locality": "Barranquilla",
+        "summary": "Train young community reporters to investigate local public spending and publish nonpartisan civic accountability reporting.",
+        "activities": [
+          "independent journalism",
+          "civic accountability",
+          "youth training"
+        ],
+        "beneficiaries": "Young adults and neighborhood residents",
+        "beneficiary_countries": [
+          "CO"
+        ],
+        "requested_amount": 15000,
+        "total_budget": 25000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "trainer fees"
+          },
+          {
+            "category": "audio recorders"
+          },
+          {
+            "category": "local travel"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 10000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_nonprofit",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "es"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "name": "Highland Water Neighbours",
+      "country": "KE",
+      "region": "Uasin Gishu",
+      "applicant_type": "Nonprofit",
+      "mission": "Install and maintain communal rainwater harvesting tanks and train residents in safe household water storage.",
+      "beneficiaries": "Low-income households",
+      "synthetic": true,
+      "project": {
+        "country": "KE",
+        "region": "Uasin Gishu",
+        "county": "Uasin Gishu",
+        "municipality": "Eldoret",
+        "locality": "Eldoret",
+        "summary": "Install and maintain communal rainwater harvesting tanks and train residents in safe household water storage.",
+        "activities": [
+          "safe drinking water",
+          "rainwater harvesting"
+        ],
+        "beneficiaries": "Low-income households",
+        "beneficiary_countries": [
+          "KE"
+        ],
+        "requested_amount": 18000,
+        "total_budget": 30000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "water tanks"
+          },
+          {
+            "category": "installation"
+          },
+          {
+            "category": "water safety training"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 12000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_ngo",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "sw"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "name": "Aire Digital Doorway",
+      "country": "GB",
+      "region": "England",
+      "applicant_type": "Nonprofit",
+      "mission": "Run free drop-in digital skills sessions for older residents who cannot access online public services.",
+      "beneficiaries": "Low-income adults over sixty",
+      "synthetic": true,
+      "project": {
+        "country": "GB",
+        "region": "England",
+        "county": "West Yorkshire",
+        "municipality": "Leeds",
+        "locality": "Leeds",
+        "summary": "Run free drop-in digital skills sessions for older residents who cannot access online public services.",
+        "activities": [
+          "digital inclusion",
+          "older people education"
+        ],
+        "beneficiaries": "Low-income adults over sixty",
+        "beneficiary_countries": [
+          "GB"
+        ],
+        "requested_amount": 9000,
+        "total_budget": 15000,
+        "currency": "GBP",
+        "costs": [
+          {
+            "category": "laptops"
+          },
+          {
+            "category": "sessional tutors"
+          },
+          {
+            "category": "accessibility software"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 6000,
+        "cofunding_currency": "GBP",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_charity",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "GBP",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "name": "Les Roues Partagees",
+      "country": "FR",
+      "region": "Hauts-de-France",
+      "applicant_type": "Nonprofit",
+      "mission": "Organiser des ateliers gratuits de reparation de velos et de mobilite pour les habitants sans emploi.",
+      "beneficiaries": "Unemployed residents",
+      "synthetic": true,
+      "project": {
+        "country": "FR",
+        "region": "Hauts-de-France",
+        "county": "Nord",
+        "municipality": "Lille",
+        "locality": "Lille",
+        "summary": "Organiser des ateliers gratuits de reparation de velos et de mobilite pour les habitants sans emploi.",
+        "activities": [
+          "bicycle repair",
+          "sustainable mobility",
+          "social inclusion"
+        ],
+        "beneficiaries": "Unemployed residents",
+        "beneficiary_countries": [
+          "FR"
+        ],
+        "requested_amount": 6000,
+        "total_budget": 10000,
+        "currency": "EUR",
+        "costs": [
+          {
+            "category": "tools"
+          },
+          {
+            "category": "replacement parts"
+          },
+          {
+            "category": "workshop rental"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 4000,
+        "cofunding_currency": "EUR",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "association_loi_1901",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "EUR",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "development",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "fr"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "name": "Mesa Youth Music Room",
+      "country": "US",
+      "region": "NM",
+      "applicant_type": "Nonprofit",
+      "mission": "Offer free weekly ensemble music lessons and loan instruments to teenagers from low-income households.",
+      "beneficiaries": "Teenagers from low-income households",
+      "synthetic": true,
+      "project": {
+        "country": "US",
+        "region": "NM",
+        "county": "Bernalillo",
+        "municipality": "Albuquerque",
+        "locality": "Albuquerque",
+        "summary": "Offer free weekly ensemble music lessons and loan instruments to teenagers from low-income households.",
+        "activities": [
+          "youth music education",
+          "instrument access"
+        ],
+        "beneficiaries": "Teenagers from low-income households",
+        "beneficiary_countries": [
+          "US"
+        ],
+        "requested_amount": 10000,
+        "total_budget": 22000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "instruments"
+          },
+          {
+            "category": "teaching fees"
+          },
+          {
+            "category": "music stands"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 12000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "501c3",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false,
+        "public_charity_status": "509a1"
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "es"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "name": "Riverbend Accessible Arts",
+      "country": "CA",
+      "region": "SK",
+      "applicant_type": "Nonprofit",
+      "mission": "Provide accessible visual art workshops led by disabled artists for adults with disabilities.",
+      "beneficiaries": "Adults with disabilities",
+      "synthetic": true,
+      "project": {
+        "country": "CA",
+        "region": "SK",
+        "county": "Saskatoon",
+        "municipality": "Saskatoon",
+        "locality": "Saskatoon",
+        "summary": "Provide accessible visual art workshops led by disabled artists for adults with disabilities.",
+        "activities": [
+          "disability arts",
+          "accessible arts education"
+        ],
+        "beneficiaries": "Adults with disabilities",
+        "beneficiary_countries": [
+          "CA"
+        ],
+        "requested_amount": 15000,
+        "total_budget": 35000,
+        "currency": "CAD",
+        "costs": [
+          {
+            "category": "artist fees"
+          },
+          {
+            "category": "adaptive art materials"
+          },
+          {
+            "category": "accessible venue rental"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 20000,
+        "cofunding_currency": "CAD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_charity",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "CAD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "name": "Raices Cafeteras",
+      "country": "CO",
+      "region": "Caldas",
+      "applicant_type": "Nonprofit",
+      "mission": "Capacitar pequenas agricultoras en compostaje y conservacion del suelo mediante parcelas demostrativas.",
+      "beneficiaries": "Smallholder women farmers",
+      "synthetic": true,
+      "project": {
+        "country": "CO",
+        "region": "Caldas",
+        "county": "Manizales",
+        "municipality": "Manizales",
+        "locality": "Manizales",
+        "summary": "Capacitar pequenas agricultoras en compostaje y conservacion del suelo mediante parcelas demostrativas.",
+        "activities": [
+          "agroecology",
+          "soil conservation",
+          "women farmers"
+        ],
+        "beneficiaries": "Smallholder women farmers",
+        "beneficiary_countries": [
+          "CO"
+        ],
+        "requested_amount": 7000,
+        "total_budget": 12000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "training fees"
+          },
+          {
+            "category": "demonstration supplies"
+          },
+          {
+            "category": "local travel"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 5000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_nonprofit",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "es"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "name": "Coastal Justice Table",
+      "country": "KE",
+      "region": "Mombasa",
+      "applicant_type": "Nonprofit",
+      "mission": "Provide community paralegal clinics on housing rights and document evictions for public-interest advocacy.",
+      "beneficiaries": "Informal settlement residents",
+      "synthetic": true,
+      "project": {
+        "country": "KE",
+        "region": "Mombasa",
+        "county": "Mombasa",
+        "municipality": "Mombasa",
+        "locality": "Mombasa",
+        "summary": "Provide community paralegal clinics on housing rights and document evictions for public-interest advocacy.",
+        "activities": [
+          "legal aid",
+          "housing rights",
+          "human rights"
+        ],
+        "beneficiaries": "Informal settlement residents",
+        "beneficiary_countries": [
+          "KE"
+        ],
+        "requested_amount": 12000,
+        "total_budget": 18000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "paralegal fees"
+          },
+          {
+            "category": "local travel"
+          },
+          {
+            "category": "case documentation"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 6000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_ngo",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "sw"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "br-recife-reading",
+      "name": "Pontes de Leitura Recife",
+      "country": "BR",
+      "region": "Pernambuco",
+      "applicant_type": "Nonprofit",
+      "mission": "Oferecer oficinas gratuitas de leitura e uma biblioteca comunitaria para criancas de bairros perifericos.",
+      "beneficiaries": "Children aged seven to twelve",
+      "synthetic": true,
+      "project": {
+        "country": "BR",
+        "region": "Pernambuco",
+        "county": "Recife",
+        "municipality": "Recife",
+        "locality": "Recife",
+        "summary": "Oferecer oficinas gratuitas de leitura e uma biblioteca comunitaria para criancas de bairros perifericos.",
+        "activities": [
+          "child literacy",
+          "community library"
+        ],
+        "beneficiaries": "Children aged seven to twelve",
+        "beneficiary_countries": [
+          "BR"
+        ],
+        "requested_amount": 5000,
+        "total_budget": 10000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "books"
+          },
+          {
+            "category": "educator fees"
+          },
+          {
+            "category": "shelves"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 5000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_nonprofit",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "pt"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "name": "Sakhi Learning Circle",
+      "country": "IN",
+      "region": "Maharashtra",
+      "applicant_type": "Nonprofit",
+      "mission": "Deliver menstrual health education and reusable menstrual supplies through adolescent girls community groups.",
+      "beneficiaries": "Adolescent girls from low-income households",
+      "synthetic": true,
+      "project": {
+        "country": "IN",
+        "region": "Maharashtra",
+        "county": "Pune",
+        "municipality": "Pune",
+        "locality": "Pune",
+        "summary": "Deliver menstrual health education and reusable menstrual supplies through adolescent girls community groups.",
+        "activities": [
+          "menstrual health",
+          "adolescent education"
+        ],
+        "beneficiaries": "Adolescent girls from low-income households",
+        "beneficiary_countries": [
+          "IN"
+        ],
+        "requested_amount": 9000,
+        "total_budget": 16000,
+        "currency": "USD",
+        "costs": [
+          {
+            "category": "educator fees"
+          },
+          {
+            "category": "reusable supplies"
+          },
+          {
+            "category": "local travel"
+          }
+        ],
+        "start": "2027-09-01",
+        "end": "2028-08-31",
+        "duration_months": 12,
+        "cofunding_amount": 7000,
+        "cofunding_currency": "USD",
+        "partners": []
+      },
+      "applicant_details": {
+        "legal_status": "registered_nonprofit",
+        "legal_years": 5,
+        "paid_staff": 2,
+        "annual_expenses": 100000,
+        "annual_income": 110000,
+        "currency": "USD",
+        "memberships": [],
+        "invited": false,
+        "nominated": false
+      },
+      "split": "reserved",
+      "assumptions": {
+        "warning": "Entire profile fictional, fixed before source research; no tailoring after freeze.",
+        "language_capacity": [
+          "en",
+          "hi"
+        ],
+        "registration": "Applicable charity/NGO registration documents and five years financial accounts available.",
+        "prior_funder_history": "No prior funding or applications.",
+        "cofunding": "Committed local cash contributions cover remaining budget.",
+        "permissions": "Site and participant permissions available.",
+        "funding_needed_by": "2027-08-01",
+        "cross_border_compliance": "No assumed foreign tax equivalency, FCRA approval, fiscal sponsor or invited status."
+      }
+    }
+  ]
+}

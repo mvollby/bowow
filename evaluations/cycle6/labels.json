@@ -1,0 +1,822 @@
+{
+  "synthetic": true,
+  "grades": [
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "reason": "Literacy, journalism or legal aid is outside conservation, agriculture or public-health project scope.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "reason": "No democracy, human-rights or accountability intervention established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "reason": "Disadvantaged-child literacy fits refreshed youth-education pillar; Brazil footprint, nonprofit and rolling route.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [
+        "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise.html",
+        "https://www.scotiabank.com/global/en/global-site.html"
+      ],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "reason": "Project does not establish a refreshed education, employment, basic-needs or economic-resilience pathway.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle5_research:td-fef-winter-2027",
+      "grade": "poor",
+      "reason": "No environmental learning or greening intervention in this project.",
+      "source_url": "https://www.td.com/ca/en/about-td/community-giving/apply-for-funding/fef-grant",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "pilot_research:gfcf",
+      "grade": "poor",
+      "reason": "Direct service is not community philanthropy or grassroots grantmaking.",
+      "source_url": "https://globalfundcommunityfoundations.org/what-we-do/grants/who-can-apply/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "reason": "Settlement/basic-needs project fits refreshed cohesion pillar; Canadian charity and rolling route.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [
+        "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise.html",
+        "https://www.scotiabank.com/global/en/global-site.html"
+      ],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "cycle5_research:td-fef-winter-2027",
+      "grade": "poor",
+      "reason": "No environmental learning or greening intervention in this project.",
+      "source_url": "https://www.td.com/ca/en/about-td/community-giving/apply-for-funding/fef-grant",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "pilot_research:gfcf",
+      "grade": "poor",
+      "reason": "Direct service is not community philanthropy or grassroots grantmaking.",
+      "source_url": "https://globalfundcommunityfoundations.org/what-we-do/grants/who-can-apply/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "reason": "Literacy, journalism or legal aid is outside conservation, agriculture or public-health project scope.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle5_research:kusanone-colombia",
+      "grade": "blocked",
+      "reason": "Request includes training/services and consumables rather than eligible capital/equipment costs.",
+      "source_url": "https://www.colombia.emb-japan.go.jp/itpr_es/cooperacionKUSANONE.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "good",
+      "reason": "Nonpartisan journalism/accountability or rights advocacy fits; eligible NGO, open January deadline, no contrary award cap.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "reason": "Project does not establish a refreshed education, employment, basic-needs or economic-resilience pathway.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "good",
+      "reason": "Small-farmer soil demonstration/training fits; Colombia NGO, open LOI, no hard award floor.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle5_research:kusanone-colombia",
+      "grade": "blocked",
+      "reason": "Request includes training/services and consumables rather than eligible capital/equipment costs.",
+      "source_url": "https://www.colombia.emb-japan.go.jp/itpr_es/cooperacionKUSANONE.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "reason": "No democracy, human-rights or accountability intervention established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "reason": "Plausible economic/basic-needs pathway, but current country funding footprint or foreign-receipt authority unresolved.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "reason": "Project implemented outside the foundation’s supported world regions.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "reason": "Project takes place in an established democracy excluded by the program.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "reason": "Plausible economic/basic-needs pathway, but current country funding footprint or foreign-receipt authority unresolved.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "blocked",
+      "reason": "Project implemented outside the foundation’s supported world regions.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "reason": "Project takes place in an established democracy excluded by the program.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "reason": "Low-income older-adult access fits participation/basic-needs pillar; UK footprint and rolling route.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [
+        "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise.html",
+        "https://www.scotiabank.com/global/en/global-site.html"
+      ],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "conditional",
+      "reason": "Health-education fit, but foreign-contribution authorization is explicitly unestablished; supply-aid portion needs confirmation.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "reason": "No democracy, human-rights or accountability intervention established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "reason": "Plausible economic/basic-needs pathway, but current country funding footprint or foreign-receipt authority unresolved.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "reason": "Primarily tank installation/direct provision, not a capacity-building pilot; capital is not normally supported.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "poor",
+      "reason": "No democracy, human-rights or accountability intervention established.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "conditional",
+      "reason": "Plausible economic/basic-needs pathway, but current country funding footprint or foreign-receipt authority unresolved.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle4_research:portland-garden-2027",
+      "grade": "blocked",
+      "reason": "Outside greater Northwest; project also exceeds the stated deliverable year.",
+      "source_url": "https://www.theportlandgardenclub.org/community/grants/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle5_research:cfh-recurring",
+      "grade": "poor",
+      "reason": "Literacy, journalism or legal aid is outside conservation, agriculture or public-health project scope.",
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "good",
+      "reason": "Nonpartisan journalism/accountability or rights advocacy fits; eligible NGO, open January deadline, no contrary award cap.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "poor",
+      "reason": "Project does not establish a refreshed education, employment, basic-needs or economic-resilience pathway.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "pilot_research:awesome-dragon",
+      "grade": "blocked",
+      "reason": "Full request exceeds the USD/EUR 1,000 ceiling; no independent smaller request defined.",
+      "source_url": "https://www.awesomefoundation.org/en/chapters/dragondreaming",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "cycle5_research:kroger-community",
+      "grade": "good",
+      "reason": "Youth music education fits published scope; local Smith’s stores, 501c3 and year-round cash request.",
+      "source_url": "https://www.thekrogerco.com/community/",
+      "additional_sources": [
+        "https://www.smithsfoodanddrug.com/stores/grocery/nm/albuquerque",
+        "https://cdn.versaic.com/kroger/d1ec83a2-3272-4c33-b980-5bf54cda62fa"
+      ],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:325599",
+      "grade": "blocked",
+      "reason": "Purely cultural projects excluded; frozen project is music lessons.",
+      "source_url": "https://simpler.grants.gov/opportunity/a97036b3-685a-4c33-8d2c-e2b6a705ca0d",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:358960",
+      "grade": "poor",
+      "reason": "Not training/outreach for Kids First pediatric genomic data.",
+      "source_url": "https://files.simpler.grants.gov/opportunities/55758ad7-4d40-42e0-b87e-ad97273cc2ab/attachments/e253c8c4-ecd7-4878-b031-6f2a17825c77/RFA-RM-27-010-Full-Announcement.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:361169",
+      "grade": "poor",
+      "reason": "Music teaching is not food/agricultural-science education.",
+      "source_url": "https://www.nifa.usda.gov/grants/programs/afri-education-workforce-development",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:364205",
+      "grade": "poor",
+      "reason": "Music lessons do not provide NASA mission-connected STEM education.",
+      "source_url": "https://www.nasa.gov/learning-resources/teams-engaging-affiliated-museums-and-informal-institutions/solicitations-awards/",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:350561",
+      "grade": "poor",
+      "reason": "Adult literacy service is not neural-mechanism research.",
+      "source_url": "https://www.nsf.gov/funding/opportunities/cogneuro-cognitive-neuroscience",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:358864",
+      "grade": "poor",
+      "reason": "Literacy service does not test oral-health systems interventions.",
+      "source_url": "https://simpler.grants.gov/opportunity/c4e39e95-ac54-466c-8d9a-774c50c6247c",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:358935",
+      "grade": "poor",
+      "reason": "Not kidney/urologic/hematologic research workforce development.",
+      "source_url": "https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/tl1/u2c-tl1",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:358959",
+      "grade": "blocked",
+      "reason": "Single-source award restricted to existing Children’s Hospital of Philadelphia recipient.",
+      "source_url": "https://files.simpler.grants.gov/opportunities/fb2c5352-295a-466a-9b53-e6a1428efcda/attachments/6fe41e2d-2677-47ef-b707-9bba7b46552c/RFA-RM-27-009-Full-Announcement.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:358960",
+      "grade": "poor",
+      "reason": "Not training/outreach for Kids First pediatric genomic data.",
+      "source_url": "https://files.simpler.grants.gov/opportunities/55758ad7-4d40-42e0-b87e-ad97273cc2ab/attachments/e253c8c4-ecd7-4878-b031-6f2a17825c77/RFA-RM-27-010-Full-Announcement.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle6_research:fundo-brasil-workers",
+      "grade": "poor",
+      "reason": "Child literacy/library is not organizing informal workers for rights.",
+      "source_url": "https://www.fundobrasil.org.br/nosso-trabalho/apoio-a-sociedade-civil/editais-gerais-e-especificos/editais-especificos/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "reason": "Project takes place in Canada, an excluded established democracy.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle6_research:seeds-soil-invite",
+      "grade": "blocked",
+      "reason": "No invitation; unsolicited proposals explicitly ineligible.",
+      "source_url": "https://seedssoilculture.org/partners/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "cycle5_research:ned-democracy-2027",
+      "grade": "blocked",
+      "reason": "Project takes place in Canada, an excluded established democracy.",
+      "source_url": "https://www.ned.org/apply-for-grant/en/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "reason": "Current primary FAQ rejects unsolicited funding applications; no invitation.",
+      "source_url": "https://www.globalfundforwomen.org/faqs/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "co-manizales-soil",
+      "opportunity_uid": "cycle6_research:seeds-soil-invite",
+      "grade": "blocked",
+      "reason": "No invitation; unsolicited proposals explicitly ineligible.",
+      "source_url": "https://seedssoilculture.org/partners/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle6_research:macif-territorial",
+      "grade": "conditional",
+      "reason": "French mobility project fits domain, but mandatory social innovation is not established by ordinary repair workshops.",
+      "source_url": "https://www.fondation-macif.org/page/obtenir-un-soutien-financier-de-la-fondation-macif",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle6_research:awards-all-england",
+      "grade": "conditional",
+      "reason": "Strong England digital-inclusion fit, GBP9k/12months within scope; required unrelated board/contact composition and compliant bank arrangements unstated.",
+      "source_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england",
+      "additional_sources": [
+        "https://www.tnlcommunityfund.org.uk/news/strengthening-your-awards-for-all-england-application-form"
+      ],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle6_research:garfield-regular",
+      "grade": "good",
+      "reason": "UK registered charity, accounts and sustained digital-inclusion project fit open regular route. GBP9k request60%ofproject is weak against usual10–20% and40%secured below around50%expected; preferences flagged, not categorical exclusions.",
+      "source_url": "https://garfieldweston.org/for-grant-applicants/how-to-apply/",
+      "additional_sources": [
+        "https://garfieldweston.org/wp-content/uploads/2026/04/Application-guidelines.pdf"
+      ],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle6_research:azim-premji-regular",
+      "grade": "good",
+      "reason": "Indian registered nonprofit’s adolescent-girl health education fits domestic grant remit; open NGO registration/application route, one-year grants allowed, no published hard floor. Routine tax-document due diligence remains.",
+      "source_url": "https://azimpremjifoundation.org/apply-for-a-grant/",
+      "additional_sources": [
+        "https://azimpremjifoundation.org/who-we-are/how-we-are-organised/grants/"
+      ],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "in-pune-menstrual",
+      "opportunity_uid": "cycle6_research:global-women-invite",
+      "grade": "blocked",
+      "reason": "Current primary FAQ rejects unsolicited funding applications; no invitation.",
+      "source_url": "https://www.globalfundforwomen.org/faqs/",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle6_research:japan-kenya-ggp",
+      "grade": "conditional",
+      "reason": "Rainwater infrastructure and concurrent safety training allowed; land-usepermission assumed, but mandatory all-inclusive external-audit budget absent and bank statement unstated.",
+      "source_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle6_research:netfund-no-open",
+      "grade": "blocked",
+      "reason": "Official page explicitly states no grants currently available.",
+      "source_url": "https://netfund.go.ke/grants",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle6_research:japan-kenya-ggp",
+      "grade": "poor",
+      "reason": "Standalone legal clinics/advocacy are not funded infrastructure or equipment; training must complement capital works.",
+      "source_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle6_research:netfund-no-open",
+      "grade": "blocked",
+      "reason": "Official page explicitly states no grants currently available.",
+      "source_url": "https://netfund.go.ke/grants",
+      "additional_sources": [],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "cycle5_research:scotiarise",
+      "grade": "good",
+      "reason": "Disadvantaged-teen music learning fits refreshed youth-education pillar; US footprint, registered nonprofit and year-round route. No fixed cap published.",
+      "source_url": "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise/funding-guidelines-application.html",
+      "additional_sources": [
+        "https://www.scotiabank.com/ca/en/about/responsibility-impact/scotiarise.html",
+        "https://www.scotiabank.com/global/en/global-site.html"
+      ],
+      "evidence_status": "primary checked (Global Fund FAQ via official-domain indexed text; other pages opened)"
+    },
+    {
+      "org_id": "ca-winnipeg-warmth",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "Music-program intake not open in December; settlement essentials project also lacks music-learning purpose. Next-cycle October awards miss frozen August funding-needed date.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "cycle6_research:tfcu-gives-monthly",
+      "grade": "conditional",
+      "reason": "Broad local literacy fit, USD8k may be requested and monthly donations open. Five legal years/current Pima location do not establish required two years of active Pima County existence; local operating history remains unstated.",
+      "source_url": "https://www.tucsonfcu.com/wp-content/uploads/2026/03/TFCU-Gives-FAQ-032026.pdf",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "br-recife-reading",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December intake closed; next-cycle October award misses August funding need. Project also lacks music-learning intervention.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "co-barranquilla-media",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December intake closed; next-cycle October award misses August funding need. Project also lacks music-learning intervention.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "fr-lille-cycles",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December intake closed; next-cycle October award misses August funding need. Project also lacks music-learning intervention.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:358864",
+      "grade": "poor",
+      "reason": "Youth ensemble lessons do not evaluate oral-health systems interventions.",
+      "source_url": "https://simpler.grants.gov/opportunity/c4e39e95-ac54-466c-8d9a-774c50c6247c",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-albuquerque-music",
+      "opportunity_uid": "grants_gov:359945",
+      "grade": "poor",
+      "reason": "Literacy or music services do not analyze archived maternal/pediatric HIV datasets and specimens.",
+      "source_url": "https://simpler.grants.gov/es/opportunity/15fcc9fd-12c5-4cd5-bfea-17af1566cf90",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:359945",
+      "grade": "poor",
+      "reason": "Literacy or music services do not analyze archived maternal/pediatric HIV datasets and specimens.",
+      "source_url": "https://simpler.grants.gov/es/opportunity/15fcc9fd-12c5-4cd5-bfea-17af1566cf90",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ca-saskatoon-access",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December music-program intake closed; next October awards miss frozen August funding need. Project also lacks music-learning purpose.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "gb-leeds-digital",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December music-program intake closed; next October awards miss frozen August funding need. Project also lacks music-learning purpose.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-eldoret-water",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December music-program intake closed; next October awards miss frozen August funding need. Project also lacks music-learning purpose.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "ke-mombasa-legal",
+      "opportunity_uid": "cycle6_research:namm-music-watch",
+      "grade": "blocked",
+      "reason": "December music-program intake closed; next October awards miss frozen August funding need. Project also lacks music-learning purpose.",
+      "source_url": "https://nammfoundation.org/programs/program-grants/",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:358855",
+      "grade": "poor",
+      "reason": "Adult literacy lessons do not deliver genomic-variation data coordination or consortium research resources.",
+      "source_url": "https://simpler.grants.gov/opportunity/c9ff9b71-b097-4198-9853-3871ccb9ba19",
+      "evidence_status": "primary checked"
+    },
+    {
+      "org_id": "us-tucson-literacy",
+      "opportunity_uid": "grants_gov:360551",
+      "grade": "blocked",
+      "reason": "Full NOFO earliest submission January1 2027 and earliest award December2027 miss current route/frozen August funding need; literacy also unrelated to urology research.",
+      "source_url": "https://files.simpler.grants.gov/opportunities/9dccc561-32c6-4e45-a89a-e2ca4cafc04a/attachments/3b0dccd2-7852-4710-8007-8be9118e3372/RFA-DK-28-314-Full-Announcement.html",
+      "evidence_status": "primary checked"
+    }
+  ]
+}

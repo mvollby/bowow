@@ -75,7 +75,7 @@ CREATE TABLE IF NOT EXISTS ingest_run (
 # Fields watched for change detection. Deadline and amount moves are the ones
 # that actually burn an applicant, so they are the point of the whole table.
 TRACKED = ("title", "deadline", "amount_min", "amount_max", "route",
-           "match_required", "partner_required", "eligibility_raw", "summary")
+           "match_required", "partner_required", "eligibility_raw", "summary", "requirements")
 
 _LIST_FIELDS = ("applicant_types", "regions", "purposes")
 
@@ -86,7 +86,7 @@ _OPP_COLUMNS = (
     "applicant_types", "regions", "purposes",
     "amount_min", "amount_max", "currency",
     "deadline", "route", "match_required", "partner_required",
-    "source_url", "field_provenance", "extraction_confidence",
+    "source_url", "field_provenance", "extraction_confidence", "requirements",
 )
 
 
@@ -105,6 +105,9 @@ class Store:
     # explicitly or every insert against an older database fails.
     MIGRATIONS = (
         ("org", "website", "TEXT"),
+        ("org", "project", "TEXT"),
+        ("org", "applicant_details", "TEXT"),
+        ("opportunity", "requirements", "TEXT"),
         ("award", "amendment", "INTEGER DEFAULT 0"),
     )
 
@@ -125,6 +128,7 @@ class Store:
         for key in _LIST_FIELDS:
             row[key] = json.dumps(row[key])
         row["field_provenance"] = json.dumps(row["field_provenance"])
+        row["requirements"] = json.dumps(row["requirements"])
         for key in ("match_required", "partner_required"):
             row[key] = None if row[key] is None else int(row[key])
         return row
@@ -215,6 +219,17 @@ class Store:
             opp.extraction_confidence = stored_conf
             touched = True
 
+        # A routine parse lacks curated project rules. Keep them only when
+        # the normalized source fields are unchanged; source changes require
+        # fresh rule review instead of silently preserving stale restrictions.
+        stored_rules = json.loads(existing["requirements"] or "[]")
+        if not opp.requirements and stored_rules:
+            previous = Store.decode(existing)
+            previous.requirements = []
+            if previous.fingerprint() == opp.fingerprint():
+                opp.requirements = stored_rules
+                touched = True
+
         return touched
 
     def upsert_award(self, award: Award) -> str:
@@ -240,20 +255,22 @@ class Store:
                   org.applicant_type, org.registry_id, org.status,
                   org.revenue, org.program_expense,
                   json.dumps(org.categories), org.mission, org.beneficiaries,
-                  org.website, int(org.synthetic))
+                  org.website, int(org.synthetic), json.dumps(org.project),
+                  json.dumps(org.applicant_details))
         if existing:
             self.conn.execute(
                 "UPDATE org SET name=?, country=?, region=?, applicant_type=?, "
                 "registry_id=?, status=?, revenue=?, program_expense=?, "
-                "categories=?, mission=?, beneficiaries=?, website=?, synthetic=? "
+                "categories=?, mission=?, beneficiaries=?, website=?, synthetic=?, "
+                "project=?, applicant_details=? "
                 "WHERE org_id=?", (*values[1:], org.org_id))
             self.conn.commit()
             return "updated"
         self.conn.execute(
             "INSERT INTO org (org_id, name, country, region, applicant_type, "
             "registry_id, status, revenue, program_expense, categories, mission, "
-            "beneficiaries, website, synthetic, first_seen) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            "beneficiaries, website, synthetic, project, applicant_details, first_seen) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (*values, utcnow()))
         self.conn.commit()
         return "inserted"
@@ -268,7 +285,9 @@ class Store:
             categories=json.loads(row["categories"] or "[]"),
             mission=row["mission"] or "", beneficiaries=row["beneficiaries"] or "",
             website=(row["website"] if "website" in row.keys() else "") or "",
-            synthetic=bool(row["synthetic"]))
+            synthetic=bool(row["synthetic"]),
+            project=json.loads(row["project"] or "{}"),
+            applicant_details=json.loads(row["applicant_details"] or "{}"))
 
     def orgs(self) -> list[Org]:
         return [self.decode_org(r) for r in
@@ -333,6 +352,7 @@ class Store:
             source_url=row["source_url"] or "",
             field_provenance=json.loads(row["field_provenance"] or "{}"),
             extraction_confidence=row["extraction_confidence"] or 0.0,
+            requirements=json.loads(row["requirements"] or "[]"),
         )
 
     def needing_extraction(self, threshold: float = 0.7,

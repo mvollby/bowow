@@ -121,6 +121,7 @@ def test_every_concept_uses_multiword_or_unambiguous_phrases():
     """Single-word concept triggers are what caused the false positive.
     Any one-word trigger must be a term that is unambiguous in this domain."""
     allowed_single = {
+        "education", "civic", "peacebuilding", "ecotourism", "bilingualism", "bilinguismo", "bilingüismo",
         "bursary", "bursaries", "scholarship", "tuition", "tutoring", "tutor",
         "mentoring", "mentorship", "literacy", "numeracy", "homework", "rural",
         "indigenous", "inuit", "metis", "aboriginal", "tribal", "newcomer",
@@ -137,3 +138,74 @@ def test_every_concept_uses_multiword_or_unambiguous_phrases():
                 assert phrase in allowed_single, (
                     f"{concept!r} fires on the bare word {phrase!r}; either "
                     f"make it a phrase or add it to the reviewed list")
+
+
+def test_colombian_mission_concepts_cross_language():
+    spanish = concepts_for("Construcción de paz, turismo comunitario y emprendimiento social")
+    english = concepts_for("Peacebuilding, community tourism and social entrepreneurship")
+    assert spanish == english == {"peacebuilding", "sustainable tourism", "social enterprise"}
+
+
+def test_incidental_peace_does_not_trigger_peacebuilding():
+    assert "peacebuilding" not in concepts_for("a quiet space for reading in peace")
+
+
+def test_environmental_project_vocabulary_matches_general_environment_funder():
+    assert "environment" in concepts_for("native habitat restoration and environmental education")
+    assert "environment" in concepts_for("Environment and Community")
+
+
+def test_community_project_funder_and_public_garden_share_scope():
+    assert "community improvement" in concepts_for("support community quality of life")
+    assert "community improvement" in concepts_for("restore a public neighborhood garden")
+
+
+def test_food_rescue_matches_hunger_relief_without_turning_all_food_research_into_a_match():
+    assert "food security" in concepts_for("food rescue and food redistribution")
+    assert "food security" in concepts_for("hunger relief and basic needs food")
+    assert "food security" not in concepts_for("food science research laboratory")
+
+
+def test_directional_broader_education_compatibility(index):
+    from bowow_pipeline.topics import hierarchical_matches
+    assert hierarchical_matches({"digital inclusion"}, {"education"})
+    assert not hierarchical_matches({"education"}, {"digital inclusion"})
+    score, why = similarity(index, "digital skills sessions", "education and learning opportunities")
+    assert 0 < score < 0.65
+    assert "broader remit compatibility" in why
+
+
+def test_does_not_invent_employment_or_basic_needs_outcomes():
+    from bowow_pipeline.topics import hierarchical_matches
+    assert not hierarchical_matches({"digital inclusion"}, {"employment skills"})
+    assert not hierarchical_matches({"newcomers"}, {"basic needs"})
+
+
+def test_basic_needs_outputs_are_recognized():
+    from bowow_pipeline.topics import hierarchical_matches
+    assert "basic needs" in concepts_for("winter clothing and household essentials")
+    assert hierarchical_matches({"food security"}, {"basic needs"})
+    assert "basic needs" not in concepts_for("household survey research")
+
+
+def test_research_does_not_inherit_community_activity_compatibility():
+    from bowow_pipeline.topics import hierarchical_matches
+    assert not hierarchical_matches({"learning support"}, {"research", "education"})
+    assert not hierarchical_matches({"digital inclusion"}, {"research", "education"})
+
+
+def test_generic_community_word_does_not_become_remit():
+    assert not concepts_for("help the community with a project")
+
+
+def test_broad_education_shared_word_does_not_verify_research_remit(index):
+    _, why = similarity(index, "education for community residents",
+                        "biomedical research education")
+    assert "shares education" not in why
+    assert "broader remit compatibility" not in why
+
+
+def test_explicit_research_activity_can_share_research_education(index):
+    _, why = similarity(index, "research education",
+                        "biomedical research education")
+    assert "shares education" in why

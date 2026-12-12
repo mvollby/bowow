@@ -1,0 +1,15 @@
+{
+  "initial_sha256": "b9ffc76a059de908b7ffe79daffc88fa9d19ddec1b0684a413e68294585a2f36",
+  "revised_sha256": "a5ccff6ce927137eb68a1d4e93fd76757e1a91e491ae63f18522736fe9bb9088",
+  "org_id": "cl-valdivia-marine",
+  "opportunity_uid": "cycle5_research:cfh-recurring",
+  "old": "good",
+  "new": "blocked",
+  "reason": "Detailed FAQ eligible project-income groups exclude high-income countries. Chile confirmed high-income by current World Bank metadata. Broad Latin-America scope does not override the narrower income requirement.",
+  "scores_seen": false,
+  "adjudication_history": [
+    "Initial GOOD omitted detailed country-income clause.",
+    "Interim CONDITIONAL treated broad region and income restriction as ambiguity.",
+    "Final BLOCKED applies regional and income requirements together; no exception or classification uncertainty verified."
+  ]
+}

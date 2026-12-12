@@ -42,3 +42,6 @@ jobs:
       - name: Run tests
         working-directory: pipeline
         run: python -m pytest tests -q
+
+      - name: Verify frozen synthetic evaluation claims
+        run: python evaluations/verify.py
